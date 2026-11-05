@@ -88,43 +88,9 @@ def send_whatsapp(message):
         time.sleep(2)
 
 
-def _in_italian_window(start_hour=7, end_hour=9):
-    """Finestra oraria italiana per l'invio (gestisce ora legale/solare)."""
-    # Permette di saltare il controllo in locale: SKIP_WINDOW=1 python send.py
-    if os.environ.get("SKIP_WINDOW") == "1":
-        log.info("SKIP_WINDOW=1: salto il controllo della finestra oraria.")
-        return True
-    now_rome = datetime.now(ZoneInfo("Europe/Rome"))
-    if start_hour <= now_rome.hour <= end_hour:
-        return True
-    log.info(
-        "Fuori finestra (ora italiana: %s): esco senza inviare.",
-        now_rome.strftime("%H:%M"),
-    )
-    return False
-    """Finestra oraria italiana per l'invio (gestisce ora legale/solare)."""
-    now_rome = datetime.now(ZoneInfo("Europe/Rome"))
-    if start_hour <= now_rome.hour <= end_hour:
-        return True
-    log.info(
-        "Fuori finestra (ora italiana: %s): esco senza inviare.",
-        now_rome.strftime("%H:%M"),
-    )
-    return False
-    """Finestra oraria italiana per l'invio (gestisce ora legale/solare)."""
-    now_rome = datetime.now(ZoneInfo("Europe/Rome"))
-    if start_hour <= now_rome.hour <= end_hour:
-        return True
-    log.info(
-        "Fuori finestra (ora italiana: %s): esco senza inviare.",
-        now_rome.strftime("%H:%M"),
-    )
-    return False
-
 
 def main():
-    if not _in_italian_window(7, 9):
-        return
+   
 
     missing = [k for k, v in {
         "CALLMEBOT_PHONE": CALLMEBOT_PHONE,

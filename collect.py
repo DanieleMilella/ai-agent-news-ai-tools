@@ -16,36 +16,9 @@ from agent import (
     log,
 )
 
-# Finestra oraria italiana in cui questo script può girare.
-# Utile per gestire ora legale/solare con cron fissi in UTC.
-# Se l'ora italiana non è tra 21 e 23, lo script esce senza fare nulla.
-def _in_italian_window(start_hour=21, end_hour=23):
-    # Permette di saltare il controllo in locale: SKIP_WINDOW=1 python collect.py
-    if os.environ.get("SKIP_WINDOW") == "1":
-        log.info("SKIP_WINDOW=1: salto il controllo della finestra oraria.")
-        return True
-    now_rome = datetime.now(ZoneInfo("Europe/Rome"))
-    if start_hour <= now_rome.hour <= end_hour:
-        return True
-    log.info(
-        "Fuori finestra (ora italiana: %s): esco senza fare nulla.",
-        now_rome.strftime("%H:%M"),
-    )
-    return False
-    
-    now_rome = datetime.now(ZoneInfo("Europe/Rome"))
-    if start_hour <= now_rome.hour <= end_hour:
-        return True
-    log.info(
-        "Fuori finestra (ora italiana: %s): esco senza fare nulla.",
-        now_rome.strftime("%H:%M"),
-    )
-    return False
-
 
 def main():
-    if not _in_italian_window(21, 23):
-        return
+    
 
     _validate_config(need_gemini=True, need_callmebot=False)
     log.info("=== Avvio raccolta ===")
