@@ -33,10 +33,13 @@ jobs:
         run: |
           git config user.name  "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git pull --rebase origin main
+          
+          # Aggiungi e committa SOLO se ci sono modifiche
           git add digest.txt
           if ! git diff --cached --quiet; then
             git commit -m "digest $(date -u +%Y-%m-%d)"
+            # Ora che le modifiche sono al sicuro nel commit, possiamo fare il pull
+            git pull --rebase origin main
             git push
           else
             echo "Nessuna modifica a digest.txt, skip commit e push"
