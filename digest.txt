@@ -1,32 +1,23 @@
-🛠️ *Nuovi tool AI del 03/11/2026*
+🛠️ *Nuovi tool AI del 06/11/2026*
 
-Ecco il bollettino dei nuovi tool AI delle ultime 24 ore:
+* **GPT-6 Cyber** (OpenAI)
+  - **Cosa fa**: Modello di cybersecurity progettato per trovare vulnerabilità sfruttabili e sviluppare correzioni. Esempio: analizza il codice di un'infrastruttura per individuare bug di sicurezza e proporre patch.
+  - **A chi serve**: Specialisti di sicurezza informatica e sviluppatori.
+  - **Distinzione**: È addestrato specificamente per rimanere all'interno di un perimetro autorizzato durante i test di sicurezza.
+  - [Fonte](https://openai.com/index/introducing-gpt-6-cyber)
 
-* **Corvo**:
-  1. Produttore: Non specificato.
-  2. Cosa fa: Riordina automaticamente la tua casella di posta elettronica man mano che arrivano i messaggi. Esempio: organizza e pulisce la inbox in autonomia.
-  3. A chi serve: Uso personale e professionisti.
-  4. Link: [Corvo](https://www.producthunt.com/products/corvo-3)
+* **Gemini Omni 1.2 Flash** (Google)
+  - **Cosa fa**: Modello multimodale rapido ed economico in grado di elaborare clip video più lunghe. Esempio: analizza e risponde su flussi video estesi in tempo reale.
+  - **A chi serve**: Sviluppatori.
+  - **Distinzione**: Ottimizzato per la velocità e la gestione economica di clip video ampie.
+  - [Fonte](https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/)
 
-* **NEXUPIRA**:
-  1. Produttore: Non specificato.
-  2. Cosa fa: Fornisce assistenti AI che consegnano direttamente il lavoro completato. Esempio: delega un task e ricevi il file pronto.
-  3. A chi serve: Sviluppatori e marketer.
-  4. Link: [NEXUPIRA](https://www.producthunt.com/products/nexupira)
+* **TraceX**
+  - **Cosa fa**: Un ingegnere AI specializzato nella risoluzione di problemi di produzione. Esempio: individua e corregge autonomamente un errore critico in un sistema software live.
+  - **A chi serve**: Sviluppatori e team DevOps.
+  - [Fonte](https://www.producthunt.com/products/tracex)
 
-* **SUN Web & API**:
-  1. Produttore: Non specificato.
-  2. Cosa fa: Converte prompt testuali e file PDF in file audio via web o API. Esempio: trasforma un documento PDF in un podcast.
-  4. Link: [SUN Web & API](https://www.producthunt.com/products/sun-ai)
-
-* **Flockbay**:
-  1. Produttore: Non specificato.
-  2. Cosa fa: Un generatore di videogiochi basato su AI e integrato con Godot. Esempio: crea un videogioco partendo da input testuali.
-  3. A chi serve: Developer e creativi.
-  4. Link: [Flockbay](https://www.producthunt.com/products/flockbay)
-
-* **Testera**:
-  1. Produttore: Non specificato.
-  2. Cosa fa: Esegue test sulle API guidati dall'intelligenza artificiale. Esempio: verifica automatica degli endpoint di un'applicazione.
-  3. A chi serve: Sviluppatori.
-  4. Link: [Testera](https://www.producthunt.com/products/testera-3)
+* **Kivo**
+  - **Cosa fa**: Fornisce dettatura gratuita on-device per qualsiasi app Mac e agenti AI. Esempio: dettare un'email direttamente in un client di posta o impartire comandi vocali a un agente.
+  - **A chi serve**: Uso personale e professionisti.
+  - [Fonte](https://www.producthunt.com/products/kivo-4)
