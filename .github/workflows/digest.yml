@@ -34,16 +34,15 @@ jobs:
           git config user.name  "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           
-          # Aggiungi e committa SOLO se ci sono modifiche
+          # Aggiungi e committa il file digest
           git add digest.txt
-          if ! git diff --cached --quiet; then
-            git commit -m "digest $(date -u +%Y-%m-%d)"
-            # Ora che le modifiche sono al sicuro nel commit, possiamo fare il pull
-            git pull --rebase origin main
-            git push
-          else
-            echo "Nessuna modifica a digest.txt, skip commit e push"
-          fi
+          git commit -m "digest $(date -u +%Y-%m-%d)" || echo "Nessuna modifica da committare"
+          
+          # Il flag --autostash risolve l'errore delle modifiche non salvate
+          git pull --rebase --autostash origin main
+          
+          # Push finale
+          git push
 
   send:
     if: |
