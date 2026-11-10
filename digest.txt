@@ -1,3 +1,25 @@
-🛠️ *Nuovi tool AI del 09/11/2026*
+🛠️ *Nuovi tool AI del 10/11/2026*
 
-Nessun nuovo tool AI rilevante nelle ultime 24 ore.
+Ecco il bollettino dei nuovi tool AI delle ultime 24 ore:
+
+* **Mythos e Fable** (Anthropic)
+  - **Cosa fa:** Nuovi modelli di linguaggio avanzati che migliorano le capacità di programmazione, ragionamento e visione, comunicando in modo più chiaro.
+  - **A chi serve:** Sviluppatori, ricercatori e professionisti che gestiscono task complessi.
+  - **Link:** [TechCrunch](https://techcrunch.com/2026/11/09/anthropic-releases-new-mythos-and-fable-models-amid-rsi-concerns/)
+
+* **Muse Ember** (Meta)
+  - **Cosa fa:** Modello di linguaggio leggero ed estremamente efficiente progettato specificamente per l'esecuzione di agenti AI.
+  - **A chi serve:** Sviluppatori e aziende che cercano soluzioni economiche per l'automazione tramite agenti.
+  - **Cosa lo distingue:** Ha un costo ridotto rispetto ai competitor di fascia alta.
+  - **Link:** [TechCrunch](https://techcrunch.com/2026/11/09/meta-releases-muse-ember-a-new-lightweight-model-for-agent-execution/)
+
+* **TK App** (Medium)
+  - **Cosa fa:** Un'applicazione di scrittura che integra direttamente l'assistenza dell'intelligenza artificiale nel flusso di creazione dei contenuti.
+  - **A chi serve:** Scrittori, blogger e content creator.
+  - **Link:** [TechCrunch](https://techcrunch.com/2026/11/09/mediums-new-tk-app-brings-ai-assistance-directly-into-the-writing-process/)
+
+* **Spacefast** (Automattic)
+  - **Cosa fa:** Piattaforma per distribuire, pubblicare e gestire app e siti web creati tramite assistenti o agenti di coding, con hosting e database integrati.
+  - **A chi serve:** Sviluppatori e creatori di app.
+  - **Cosa lo distingue:** Si paga in base all'infrastruttura anziché tramite crediti AI.
+  - **Link:** [TechCrunch](https://techcrunch.com/2026/11/09/automattic-debuts-a-platform-to-deploy-vibe-coding-apps-amid-a-changing-internet/)
