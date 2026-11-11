@@ -1,25 +1,18 @@
-🛠️ *Nuovi tool AI del 10/11/2026*
+🛠️ *Nuovi tool AI del 11/11/2026*
 
-Ecco il bollettino dei nuovi tool AI delle ultime 24 ore:
+Ecco i nuovi tool AI e gli aggiornamenti rilevanti delle ultime 24 ore:
 
-* **Mythos e Fable** (Anthropic)
-  - **Cosa fa:** Nuovi modelli di linguaggio avanzati che migliorano le capacità di programmazione, ragionamento e visione, comunicando in modo più chiaro.
-  - **A chi serve:** Sviluppatori, ricercatori e professionisti che gestiscono task complessi.
-  - **Link:** [TechCrunch](https://techcrunch.com/2026/11/09/anthropic-releases-new-mythos-and-fable-models-amid-rsi-concerns/)
+* **Claude Meetings** (Anthropic)
+  - **Cosa fa**: Trasforma le discussioni lavorative in piani, task e timeline su una lavagna, rispondendo in chat e recuperando dati dai file di lavoro collegati. (Es: pianificare un progetto aziendale partendo da una riunione vocale).
+  - **A chi serve**: Manager, team di lavoro, professionisti.
+  - **Link**: [TechCrunch](https://techcrunch.com/2026/11/10/anthropic-launches-claude-meetings-to-turn-workplace-discussions-into-plans-and-tasks/)
 
-* **Muse Ember** (Meta)
-  - **Cosa fa:** Modello di linguaggio leggero ed estremamente efficiente progettato specificamente per l'esecuzione di agenti AI.
-  - **A chi serve:** Sviluppatori e aziende che cercano soluzioni economiche per l'automazione tramite agenti.
-  - **Cosa lo distingue:** Ha un costo ridotto rispetto ai competitor di fascia alta.
-  - **Link:** [TechCrunch](https://techcrunch.com/2026/11/09/meta-releases-muse-ember-a-new-lightweight-model-for-agent-execution/)
+* **Gemini per la sanità** (Google Cloud)
+  - **Cosa fa**: Unifica i dati clinici e automatizza i flussi di lavoro amministrativi per ridurre il carico burocratico in ambito medico. (Es: organizzare la cartella clinica di un paziente e velocizzare i report).
+  - **A chi serve**: Personale medico, strutture sanitarie, ricercatori clinici.
+  - **Link**: [Google Blog](https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gemini-for-healthcare/)
 
-* **TK App** (Medium)
-  - **Cosa fa:** Un'applicazione di scrittura che integra direttamente l'assistenza dell'intelligenza artificiale nel flusso di creazione dei contenuti.
-  - **A chi serve:** Scrittori, blogger e content creator.
-  - **Link:** [TechCrunch](https://techcrunch.com/2026/11/09/mediums-new-tk-app-brings-ai-assistance-directly-into-the-writing-process/)
-
-* **Spacefast** (Automattic)
-  - **Cosa fa:** Piattaforma per distribuire, pubblicare e gestire app e siti web creati tramite assistenti o agenti di coding, con hosting e database integrati.
-  - **A chi serve:** Sviluppatori e creatori di app.
-  - **Cosa lo distingue:** Si paga in base all'infrastruttura anziché tramite crediti AI.
-  - **Link:** [TechCrunch](https://techcrunch.com/2026/11/09/automattic-debuts-a-platform-to-deploy-vibe-coding-apps-amid-a-changing-internet/)
+* **AlphaProof Code** (Google DeepMind)
+  - **Cosa fa**: Agenti basati su Gemini che scrivono e verificano milioni di linee di codice crittografico complesse tramite prove formali. (Es: verificare la sicurezza di un sistema di crittografia come Signal).
+  - **A chi serve**: Sviluppatori software, esperti di cybersecurity.
+  - **Link**: [Google DeepMind](https://deepmind.google/blog/introducing-alphaproof-code/)
