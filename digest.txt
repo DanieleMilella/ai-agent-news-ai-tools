@@ -1,18 +1,26 @@
-🛠️ *Nuovi tool AI del 11/11/2026*
+🛠️ *Nuovi tool AI del 12/11/2026*
 
-Ecco i nuovi tool AI e gli aggiornamenti rilevanti delle ultime 24 ore:
+* **Gemini Decisions API** (Google)
+  * **Cosa fa**: Fornisce decisioni multimodali rapide e calibrate basate sul modello Gemini Decision (es. analizzare dati visivi e testuali complessi per restituire una scelta ottimizzata).
+  * **A chi serve**: Sviluppatori.
+  * **Link**: [Fonte](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/)
 
-* **Claude Meetings** (Anthropic)
-  - **Cosa fa**: Trasforma le discussioni lavorative in piani, task e timeline su una lavagna, rispondendo in chat e recuperando dati dai file di lavoro collegati. (Es: pianificare un progetto aziendale partendo da una riunione vocale).
-  - **A chi serve**: Manager, team di lavoro, professionisti.
-  - **Link**: [TechCrunch](https://techcrunch.com/2026/11/10/anthropic-launches-claude-meetings-to-turn-workplace-discussions-into-plans-and-tasks/)
+* **Tabletop** (Google Labs)
+  * **Cosa fa**: Crea spazi di collaborazione personalizzabili per gruppi, permettendo di pianificare e costruire itinerari interattivi, sondaggi e bracket di squadra (es. organizzare un viaggio di gruppo).
+  * **A chi serve**: Uso personale e team.
+  * **Link**: [Fonte](https://blog.google/innovation-and-ai/models-and-research/google-labs/tabletop/)
 
-* **Gemini per la sanità** (Google Cloud)
-  - **Cosa fa**: Unifica i dati clinici e automatizza i flussi di lavoro amministrativi per ridurre il carico burocratico in ambito medico. (Es: organizzare la cartella clinica di un paziente e velocizzare i report).
-  - **A chi serve**: Personale medico, strutture sanitarie, ricercatori clinici.
-  - **Link**: [Google Blog](https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/gemini-for-healthcare/)
+* **Earlybird**
+  * **Cosa fa**: Speech-to-text da 29 milioni di parametri che trascrive e restituisce le parole prima ancora che l'utente finisca di pronunciarle.
+  * **A chi serve**: Sviluppatori e uso personale.
+  * **Link**: [Fonte](https://www.producthunt.com/products/earlybird-5)
 
-* **AlphaProof Code** (Google DeepMind)
-  - **Cosa fa**: Agenti basati su Gemini che scrivono e verificano milioni di linee di codice crittografico complesse tramite prove formali. (Es: verificare la sicurezza di un sistema di crittografia come Signal).
-  - **A chi serve**: Sviluppatori software, esperti di cybersecurity.
-  - **Link**: [Google DeepMind](https://deepmind.google/blog/introducing-alphaproof-code/)
+* **Mister Blocks**
+  * **Cosa fa**: Genera istruzioni di costruzione partendo da una foto di mattoncini LEGO (es. fotografare un mucchio di pezzi per ottenere un progetto di assemblaggio).
+  * **A chi serve**: Uso personale e designer.
+  * **Link**: [Fonte](https://www.producthunt.com/products/mister-blocks)
+
+* **Pomerado**
+  * **Cosa fa**: Converte qualsiasi sito web in un Model Context Protocol (MCP) utilizzabile dagli agenti AI.
+  * **A chi serve**: Sviluppatori.
+  * **Link**: [Fonte](https://news.ycombinator.com/item?id=50455811)
