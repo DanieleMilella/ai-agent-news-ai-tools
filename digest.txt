@@ -1,26 +1,19 @@
-🛠️ *Nuovi tool AI del 12/11/2026*
+🛠️ *Nuovi tool AI del 13/11/2026*
 
-* **Gemini Decisions API** (Google)
-  * **Cosa fa**: Fornisce decisioni multimodali rapide e calibrate basate sul modello Gemini Decision (es. analizzare dati visivi e testuali complessi per restituire una scelta ottimizzata).
-  * **A chi serve**: Sviluppatori.
-  * **Link**: [Fonte](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/)
+Ecco il bollettino giornaliero sui nuovi tool AI:
 
-* **Tabletop** (Google Labs)
-  * **Cosa fa**: Crea spazi di collaborazione personalizzabili per gruppi, permettendo di pianificare e costruire itinerari interattivi, sondaggi e bracket di squadra (es. organizzare un viaggio di gruppo).
-  * **A chi serve**: Uso personale e team.
-  * **Link**: [Fonte](https://blog.google/innovation-and-ai/models-and-research/google-labs/tabletop/)
+* **Nectar** (di Nectar): 
+  - **Cosa fa:** Agente AI che automatizza l'influencer marketing, consentendo ai brand di scoprire creator, gestire partnership e tracciare le campagne (es. trovare e contattare automaticamente i creator per una campagna social).
+  - **A chi serve:** Marketer e brand.
+  - **Link:** [TechCrunch](https://techcrunch.com/2026/11/12/nectar-launches-an-ai-agent-to-automate-creator-discovery-and-outreach-for-brands/)
 
-* **Earlybird**
-  * **Cosa fa**: Speech-to-text da 29 milioni di parametri che trascrive e restituisce le parole prima ancora che l'utente finisca di pronunciarle.
-  * **A chi serve**: Sviluppatori e uso personale.
-  * **Link**: [Fonte](https://www.producthunt.com/products/earlybird-5)
+* **Phota Labs** (di Phota Labs): 
+  - **Cosa fa:** Automatizza l'editing fotografico per trasformare foto quotidiane in scatti professionali (es. migliorare istantaneamente l'illuminazione e la qualità di una foto scattata con lo smartphone).
+  - **A chi serve:** Uso personale e content creator.
+  - **Link:** [TechCrunch](https://techcrunch.com/2026/11/12/phota-labs-uses-ai-to-turn-everyday-photos-into-professional-shots/)
 
-* **Mister Blocks**
-  * **Cosa fa**: Genera istruzioni di costruzione partendo da una foto di mattoncini LEGO (es. fotografare un mucchio di pezzi per ottenere un progetto di assemblaggio).
-  * **A chi serve**: Uso personale e designer.
-  * **Link**: [Fonte](https://www.producthunt.com/products/mister-blocks)
-
-* **Pomerado**
-  * **Cosa fa**: Converte qualsiasi sito web in un Model Context Protocol (MCP) utilizzabile dagli agenti AI.
-  * **A chi serve**: Sviluppatori.
-  * **Link**: [Fonte](https://news.ycombinator.com/item?id=50455811)
+* **Gemini Decisions API** (di Google): 
+  - **Cosa fa:** Modello che non genera testo ma risponde fino a 1.000 domande a scelta multipla o sì/no basate su un input (es. analizzare un PDF e valutare 1.000 criteri in un unico passaggio).
+  - **A chi serve:** Sviluppatori e ricercatori.
+  - **Cosa lo distingue:** Restituisce solo probabilità e punteggi di confidenza (0 token di output generati).
+  - **Link:** [Reddit](https://www.reddit.com/r/artificial/comments/1xufdsi/googles_gemini_decision_1_returns_zero_text_it/)
