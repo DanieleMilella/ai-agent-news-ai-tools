@@ -1,28 +1,3 @@
-🛠️ *Nuovi tool AI del 14/11/2026*
+🛠️ *Nuovi tool AI del 15/11/2026*
 
-Ecco il bollettino dei nuovi tool AI delle ultime 24 ore:
-
-* **ChatGPT Wallet** (OpenAI)
-  - **Cosa fa:** Permette agli agenti AI di effettuare acquisti ed effettuare il checkout per conto dell'utente (es. comprare un prodotto online su approvazione).
-  - **A chi serve:** Uso personale e professionale.
-  - **Link:** [TechCrunch](https://techcrunch.com/2026/11/13/chatgpts-new-wallet-lets-ai-agents-shop-and-check-out-for-you/)
-
-* **ElevenAI** (ElevenLabs)
-  - **Cosa fa:** Un'applicazione di dettatura e presa di note per riunioni pensata per team e aziende (es. trascrivere e sintetizzare un meeting aziendale).
-  - **A chi serve:** Team e aziende.
-  - **Link:** [TechCrunch](https://techcrunch.com/2026/11/13/elevenlabs-new-app-combines-meeting-note-taking-and-dictation-for-teams/)
-
-* **Paxper**
-  - **Cosa fa:** Permette di creare infrastruttura cloud in modo visivo e di revisionare ogni modifica (es. disegnare un'architettura cloud e generare la configurazione).
-  - **A chi serve:** Sviluppatori e sistemisti.
-  - **Link:** [Product Hunt](https://www.producthunt.com/products/paxper)
-
-* **Claude Meetings** (Anthropic)
-  - **Cosa fa:** Aggiunge Claude alle chiamate Google Meet per prendere note, trascrivere e avviare il lavoro in tempo reale mentre si parla.
-  - **A chi serve:** Team, aziende e professionisti.
-  - **Link:** [Reddit](https://www.reddit.com/r/artificial/comments/1xv0hd3/claude_can_now_take_notes_in_google_meet_with/)
-
-* **Inkling 2 Small** (Thinking Machines Lab)
-  - **Cosa fa:** Modello open-weights Mixture-of-Experts da 594B (17B attivi) con supporto per input di immagini e sforzo variabile, rilasciato su Hugging Face con licenza Apache 2.0.
-  - **A chi serve:** Sviluppatori e ricercatori.
-  - **Link:** [Reddit](https://www.reddit.com/r/artificial/comments/1xvhgst/thinking_machines_lab_releases_inkling_2_small/)
+Nessun nuovo tool AI rilevante nelle ultime 24 ore.
