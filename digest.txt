@@ -1,3 +1,30 @@
-🛠️ *Nuovi tool AI del 15/11/2026*
+🛠️ *Nuovi tool AI del 16/11/2026*
 
-Nessun nuovo tool AI rilevante nelle ultime 24 ore.
+Ecco il bollettino dei tool AI delle ultime 24 ore:
+
+*   **Canvas by AgentGrid.io** (AgentGrid.io)
+    *   **Cosa fa:** Offre una canvas visiva per collaborare con l'intelligenza artificiale su progetti agentici (es. pianificare flussi di lavoro complessi con agenti multipli).
+    *   **A chi serve:** Sviluppatori e designer di sistemi AI.
+    *   **Link:** [Product Hunt](https://www.producthunt.com/products/agentgrid-io)
+
+*   **Perit Marketplace**
+    *   **Cosa fa:** Permette di vendere i propri dati e task RL (Reinforcement Learning) direttamente ai laboratori di frontiera AI.
+    *   **A chi serve:** Ricercatori e creatori di dati.
+    *   **Link:** [Product Hunt](https://www.producthunt.com/products/perit-marketplace)
+
+*   **LongCat-2.5** (Meituan)
+    *   **Cosa fa:** Un modello open-source da 1.6T di parametri totali che accetta input di testo, immagini e video.
+    *   **A chi serve:** Sviluppatori avanzati e ricercatori (attualmente ottimizzato per NPU Huawei).
+    *   **Cosa lo distingue:** Ha un'architettura ibrida con circa 48B di parametri attivi per token e ottiene punteggi elevati su Terminal Bench.
+    *   **Link:** [Reddit](https://www.reddit.com/r/artificial/comments/1xwx2hc/meituan_opensourced_longcat25_a_16t_agent_model/)
+
+*   **Claude Code Projects / Worker Threads** (Anthropic)
+    *   **Cosa fa:** Coordina sessioni di cloud coding parallele, dove un coordinatore scompone un task e lo assegna a branch Git e sessioni separate.
+    *   **A chi serve:** Sviluppatori software.
+    *   **Cosa lo distingue:** Sostituisce la classica gestione a cartelle con un sistema multi-agente basato su thread paralleli indipendenti.
+    *   **Link:** [Reddit](https://www.reddit.com/r/artificial/comments/1xwj3v0/anthropic_rebuilds_claude_code_projects_around_a/)
+
+*   **Row-Bot** (Sidd Sachar)
+    *   **Cosa fa:** Controlla localmente il computer muovendo il mouse, digitando e interagendo con le app reali.
+    *   **A chi serve:** Sviluppatori e utenti in cerca di automazione desktop locale.
+    *   **Link:** [GitHub](https://github.com/siddsachar/row-bot)
