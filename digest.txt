@@ -1,16 +1,32 @@
-🛠️ *Nuovi tool AI del 17/11/2026*
+🛠️ *Nuovi tool AI del 18/11/2026*
 
-* **ByteVoice** (Team/Produttore non specificato)
-  * **Cosa fa**: Permette di parlare vocalmente con i propri agenti di codifica e ascoltare le loro risposte. Esempio: impartire istruzioni vocali a un agente di programmazione e riceverne il feedback audio.
-  * **A chi serve**: Sviluppatori.
-  * **Link**: [Product Hunt](https://www.producthunt.com/products/bytevoice)
+* **Lumo Desktop** (Proton)
+  * **Cosa fa**: App desktop che automatizza attività tra file e app collegate, offrendo controlli granulari sull'accesso dell'IA. Esempio: riassumere documenti locali gestendo rigorosamente la privacy.
+  * **A chi serve**: Uso personale e professionisti attenti alla privacy.
+  * **Cosa lo distingue**: È un'alternativa a ChatGPT e Claude focalizzata sulla sicurezza dei dati.
+  * [Fonte](https://techcrunch.com/2026/11/17/protons-lumo-a-privacy-focused-alternative-to-chatgpt-and-claude-arrives-on-desktop/)
 
-* **LexiCAD** (Team/Produttore non specificato)
-  * **Cosa fa**: Trasforma descrizioni in linguaggio naturale in progetti CAD pronti all'uso. Esempio: descrivere a parole un componente meccanico per vederne generato il disegno tecnico.
-  * **A chi serve**: Designer, ingegneri e modellatori 3D.
-  * **Link**: [Product Hunt](https://www.producthunt.com/products/lexicad)
+* **Daydream AI Agent** (Daydream)
+  * **Cosa fa**: Agente di shopping che ricorda lo stile dell'utente, prova vestiti virtualmente, pianifica outfit e completa acquisti. Esempio: creare un abbinamento con i capi del proprio guardaroba e monitorare i saldi.
+  * **A chi serve**: Acquirenti online e appassionati di moda.
+  * [Fonte](https://techcrunch.com/2026/11/17/daydreams-new-ai-agent-acts-as-your-personal-stylist-and-shop-for-you-too/)
 
-* **Kitesurf** (Cloudflare)
-  * **Cosa fa**: Un motore di browser open-source progettato specificamente per agenti AI che esegue il rendering su cloud worker senza usare container browser tradizionali come Chromium. Esempio: consentire a uno script Puppeteer di interagire con pagine web via Chrome DevTools Protocol senza un'istanza browser pesante.
-  * **A chi serve**: Sviluppatori e ingegneri AI.
-  * **Link**: [Reddit](https://www.reddit.com/r/artificial/comments/1xya7o1/cloudflare_opensourced_its_browser_for_ai_agents/)
+* **GPT-6.2 Astra e Sol** (OpenAI)
+  * **Cosa fa**: Nuovi modelli per ChatGPT Work, Codex e API con output professionali, programmazione e uso del computer migliorati a costi inferiori.
+  * **A chi serve**: Sviluppatori e professionisti.
+  * [Fonte](https://openai.com/index/introducing-gpt-6-2-astra-sol)
+
+* **ChatGPT for Sales** (OpenAI)
+  * **Cosa fa**: Plugin per ricerche di mercato, preparazione di pitch e aggiornamento del CRM. Esempio: preparare una trattativa commerciale analizzando i potenziali clienti.
+  * **A chi serve**: Team di vendita e marketer.
+  * [Fonte](https://openai.com/index/introducing-chatgpt-for-sales)
+
+* **GatherHQ Agent Research**
+  * **Cosa fa**: Agente IA che compila sondaggi al posto dell'utente.
+  * **A chi serve**: Ricercatori e analisti.
+  * [Fonte](https://www.producthunt.com/products/gatherhq-agent-research)
+
+* **Agents API** (Recall.ai)
+  * **Cosa fa**: API per inviare agenti IA autonomi a partecipare alle riunioni.
+  * **A chi serve**: Sviluppatori e professionisti.
+  * [Fonte](https://www.producthunt.com/products/recall-ai)
