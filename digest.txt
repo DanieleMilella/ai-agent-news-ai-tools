@@ -1,32 +1,10 @@
-🛠️ *Nuovi tool AI del 18/11/2026*
+🛠️ *Nuovi tool AI del 19/11/2026*
 
-* **Lumo Desktop** (Proton)
-  * **Cosa fa**: App desktop che automatizza attività tra file e app collegate, offrendo controlli granulari sull'accesso dell'IA. Esempio: riassumere documenti locali gestendo rigorosamente la privacy.
-  * **A chi serve**: Uso personale e professionisti attenti alla privacy.
-  * **Cosa lo distingue**: È un'alternativa a ChatGPT e Claude focalizzata sulla sicurezza dei dati.
-  * [Fonte](https://techcrunch.com/2026/11/17/protons-lumo-a-privacy-focused-alternative-to-chatgpt-and-claude-arrives-on-desktop/)
+Ecco il bollettino dei nuovi tool AI delle ultime 24 ore:
 
-* **Daydream AI Agent** (Daydream)
-  * **Cosa fa**: Agente di shopping che ricorda lo stile dell'utente, prova vestiti virtualmente, pianifica outfit e completa acquisti. Esempio: creare un abbinamento con i capi del proprio guardaroba e monitorare i saldi.
-  * **A chi serve**: Acquirenti online e appassionati di moda.
-  * [Fonte](https://techcrunch.com/2026/11/17/daydreams-new-ai-agent-acts-as-your-personal-stylist-and-shop-for-you-too/)
-
-* **GPT-6.2 Astra e Sol** (OpenAI)
-  * **Cosa fa**: Nuovi modelli per ChatGPT Work, Codex e API con output professionali, programmazione e uso del computer migliorati a costi inferiori.
-  * **A chi serve**: Sviluppatori e professionisti.
-  * [Fonte](https://openai.com/index/introducing-gpt-6-2-astra-sol)
-
-* **ChatGPT for Sales** (OpenAI)
-  * **Cosa fa**: Plugin per ricerche di mercato, preparazione di pitch e aggiornamento del CRM. Esempio: preparare una trattativa commerciale analizzando i potenziali clienti.
-  * **A chi serve**: Team di vendita e marketer.
-  * [Fonte](https://openai.com/index/introducing-chatgpt-for-sales)
-
-* **GatherHQ Agent Research**
-  * **Cosa fa**: Agente IA che compila sondaggi al posto dell'utente.
-  * **A chi serve**: Ricercatori e analisti.
-  * [Fonte](https://www.producthunt.com/products/gatherhq-agent-research)
-
-* **Agents API** (Recall.ai)
-  * **Cosa fa**: API per inviare agenti IA autonomi a partecipare alle riunioni.
-  * **A chi serve**: Sviluppatori e professionisti.
-  * [Fonte](https://www.producthunt.com/products/recall-ai)
+* **Gemini (Google)**: L'app ora supporta i dispositivi Android a memoria ridotta, permettendo l'accesso a Gemini Live e alla creazione di immagini personalizzate. Utile per uso personale su smartphone meno recenti. [Fonte](https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/)
+* **Incredible Agents**: Voice AI veloce che visualizza lo schermo ed esegue agenti (es. automatizzare flussi di lavoro leggendo l'interfaccia). Utile per sviluppatori e uso personale. [Fonte](https://www.producthunt.com/products/incredible?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed)
+* **AssemblyAI-STT-3.7**: Speech-to-Text per chiamate in tempo reale, agenti vocali e registrazioni (es. trascrivere una call live). Utile per sviluppatori. [Fonte](https://www.producthunt.com/products/assemblyai?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed)
+* **Confidential Cloud**: Cloud AI privato che non può visualizzare i dati degli utenti (es. elaborare documenti aziendali riservati in sicurezza). Utile per aziende e sviluppatori. [Fonte](https://www.producthunt.com/products/confidential-cloud?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed)
+* **UI Verify**: Tool di test visivo per agenti di codifica (es. verificare l'interfaccia generata da un agente). Utile per sviluppatori. [Fonte](https://www.producthunt.com/products/ui-verify?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed)
+* **worldinmotion**: Gestisce messaggi crittografati tra agenti AI di vendor diversi. Utile per sviluppatori. [Fonte](https://www.producthunt.com/products/worldinmotion?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed)
