@@ -1,10 +1,28 @@
-🛠️ *Nuovi tool AI del 19/11/2026*
+🛠️ *Nuovi tool AI del 20/11/2026*
 
-Ecco il bollettino dei nuovi tool AI delle ultime 24 ore:
+Ecco il bollettino giornaliero sui nuovi tool AI:
 
-* **Gemini (Google)**: L'app ora supporta i dispositivi Android a memoria ridotta, permettendo l'accesso a Gemini Live e alla creazione di immagini personalizzate. Utile per uso personale su smartphone meno recenti. [Fonte](https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/)
-* **Incredible Agents**: Voice AI veloce che visualizza lo schermo ed esegue agenti (es. automatizzare flussi di lavoro leggendo l'interfaccia). Utile per sviluppatori e uso personale. [Fonte](https://www.producthunt.com/products/incredible?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed)
-* **AssemblyAI-STT-3.7**: Speech-to-Text per chiamate in tempo reale, agenti vocali e registrazioni (es. trascrivere una call live). Utile per sviluppatori. [Fonte](https://www.producthunt.com/products/assemblyai?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed)
-* **Confidential Cloud**: Cloud AI privato che non può visualizzare i dati degli utenti (es. elaborare documenti aziendali riservati in sicurezza). Utile per aziende e sviluppatori. [Fonte](https://www.producthunt.com/products/confidential-cloud?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed)
-* **UI Verify**: Tool di test visivo per agenti di codifica (es. verificare l'interfaccia generata da un agente). Utile per sviluppatori. [Fonte](https://www.producthunt.com/products/ui-verify?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed)
-* **worldinmotion**: Gestisce messaggi crittografati tra agenti AI di vendor diversi. Utile per sviluppatori. [Fonte](https://www.producthunt.com/products/worldinmotion?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed)
+* **Gemini (Aggiornamento Mac)** (Google)
+  1. **Cosa fa**: Un agente AI per Mac che organizza file, compila moduli e gestisce flussi di lavoro complessi. (Es. riordinare automaticamente la scrivania del Mac).
+  2. **A chi serve**: Uso personale e professionisti.
+  3. [Link](https://techcrunch.com/2026/11/19/google-gives-gemini-the-ability-to-use-your-mac-for-you/)
+
+* **Tecla**
+  1. **Cosa fa**: Un agente AI proattivo la cui interfaccia è una lista di cose da fare (TODO list). (Es. gestire e completare in autonomia le attività pianificate nella lista).
+  2. **A chi serve**: Uso personale e marketer.
+  3. [Link](https://www.producthunt.com/products/tecla-3)
+
+* **Adside**
+  1. **Cosa fa**: Un team di agenti AI specializzati che gestiscono le inserzioni pubblicitarie a pagamento. (Es. ottimizzare le campagne ADV).
+  2. **A chi serve**: Marketer.
+  3. [Link](https://www.producthunt.com/products/adside)
+
+* **Rezora IO**
+  1. **Cosa fa**: Consente di creare e lanciare assistenti vocali AI in 10 minuti. (Es. configurare un agente vocale per l'assistenza clienti).
+  2. **A chi serve**: Sviluppatori e marketer.
+  3. [Link](https://www.producthunt.com/products/rezora-io-ai-calling-assistant)
+
+* **Polylane for Azure**
+  1. **Cosa fa**: Un ingegnere AI di turno (on-call) per le applicazioni su Azure. (Es. monitorare e intervenire sui sistemi cloud).
+  2. **A chi serve**: Sviluppatori.
+  3. [Link](https://www.producthunt.com/products/polylane)
