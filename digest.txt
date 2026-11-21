@@ -1,28 +1,28 @@
-🛠️ *Nuovi tool AI del 20/11/2026*
+🛠️ *Nuovi tool AI del 21/11/2026*
 
-Ecco il bollettino giornaliero sui nuovi tool AI:
+Ecco il bollettino dei nuovi tool AI delle ultime 24 ore:
 
-* **Gemini (Aggiornamento Mac)** (Google)
-  1. **Cosa fa**: Un agente AI per Mac che organizza file, compila moduli e gestisce flussi di lavoro complessi. (Es. riordinare automaticamente la scrivania del Mac).
-  2. **A chi serve**: Uso personale e professionisti.
-  3. [Link](https://techcrunch.com/2026/11/19/google-gives-gemini-the-ability-to-use-your-mac-for-you/)
+* **ThreadLore** 
+  * **Cosa fa:** Trasforma foto di tessuti in bozze di telai modificabili. Esempio: carichi l'immagine di una stoffa per ricavare lo schema digitale pronto per la tessitura.
+  * **A chi serve:** Designer, artigiani e appassionati di tessitura.
+  * **Link:** [Product Hunt](https://www.producthunt.com/products/threadlore)
 
-* **Tecla**
-  1. **Cosa fa**: Un agente AI proattivo la cui interfaccia è una lista di cose da fare (TODO list). (Es. gestire e completare in autonomia le attività pianificate nella lista).
-  2. **A chi serve**: Uso personale e marketer.
-  3. [Link](https://www.producthunt.com/products/tecla-3)
+* **Mailpipe** 
+  * **Cosa fa:** Scrive bozze di risposte per Apple Mail utilizzando un agente AI locale tramite CLI. Esempio: genera automaticamente una risposta a una email di lavoro direttamente dal terminale.
+  * **A chi serve:** Sviluppatori e professionisti che usano Apple Mail.
+  * **Link:** [Product Hunt](https://www.producthunt.com/products/mailpipe-2)
 
-* **Adside**
-  1. **Cosa fa**: Un team di agenti AI specializzati che gestiscono le inserzioni pubblicitarie a pagamento. (Es. ottimizzare le campagne ADV).
-  2. **A chi serve**: Marketer.
-  3. [Link](https://www.producthunt.com/products/adside)
+* **Interview Coach** 
+  * **Cosa fa:** Permette di fare pratica per i colloqui di lavoro parlando ad alta voce. Esempio: simula un'intervista verbale per allenare le risposte.
+  * **A chi serve:** Chi cerca lavoro o vuole prepararsi per un colloquio.
+  * **Link:** [Product Hunt](https://www.producthunt.com/products/interview-coach-3)
 
-* **Rezora IO**
-  1. **Cosa fa**: Consente di creare e lanciare assistenti vocali AI in 10 minuti. (Es. configurare un agente vocale per l'assistenza clienti).
-  2. **A chi serve**: Sviluppatori e marketer.
-  3. [Link](https://www.producthunt.com/products/rezora-io-ai-calling-assistant)
+* **greatai Review** 
+  * **Cosa fa:** Offre revisioni del codice basate su IA e intervento umano per progetti open source e organizzazioni no-profit.
+  * **A chi serve:** Sviluppatori e maintainer di progetti open source.
+  * **Link:** [Product Hunt](https://www.producthunt.com/products/greatai-review)
 
-* **Polylane for Azure**
-  1. **Cosa fa**: Un ingegnere AI di turno (on-call) per le applicazioni su Azure. (Es. monitorare e intervenire sui sistemi cloud).
-  2. **A chi serve**: Sviluppatori.
-  3. [Link](https://www.producthunt.com/products/polylane)
+* **Fack’d** 
+  * **Cosa fa:** Verifica i fatti in tempo reale direttamente su YouTube mentre il video è in riproduzione, fornendo le fonti.
+  * **A chi serve:** Ricercatori e uso personale.
+  * **Link:** [Product Hunt](https://www.producthunt.com/products/fack-d)
