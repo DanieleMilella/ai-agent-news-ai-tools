@@ -1,28 +1,3 @@
-🛠️ *Nuovi tool AI del 21/11/2026*
+🛠️ *Nuovi tool AI del 22/11/2026*
 
-Ecco il bollettino dei nuovi tool AI delle ultime 24 ore:
-
-* **ThreadLore** 
-  * **Cosa fa:** Trasforma foto di tessuti in bozze di telai modificabili. Esempio: carichi l'immagine di una stoffa per ricavare lo schema digitale pronto per la tessitura.
-  * **A chi serve:** Designer, artigiani e appassionati di tessitura.
-  * **Link:** [Product Hunt](https://www.producthunt.com/products/threadlore)
-
-* **Mailpipe** 
-  * **Cosa fa:** Scrive bozze di risposte per Apple Mail utilizzando un agente AI locale tramite CLI. Esempio: genera automaticamente una risposta a una email di lavoro direttamente dal terminale.
-  * **A chi serve:** Sviluppatori e professionisti che usano Apple Mail.
-  * **Link:** [Product Hunt](https://www.producthunt.com/products/mailpipe-2)
-
-* **Interview Coach** 
-  * **Cosa fa:** Permette di fare pratica per i colloqui di lavoro parlando ad alta voce. Esempio: simula un'intervista verbale per allenare le risposte.
-  * **A chi serve:** Chi cerca lavoro o vuole prepararsi per un colloquio.
-  * **Link:** [Product Hunt](https://www.producthunt.com/products/interview-coach-3)
-
-* **greatai Review** 
-  * **Cosa fa:** Offre revisioni del codice basate su IA e intervento umano per progetti open source e organizzazioni no-profit.
-  * **A chi serve:** Sviluppatori e maintainer di progetti open source.
-  * **Link:** [Product Hunt](https://www.producthunt.com/products/greatai-review)
-
-* **Fack’d** 
-  * **Cosa fa:** Verifica i fatti in tempo reale direttamente su YouTube mentre il video è in riproduzione, fornendo le fonti.
-  * **A chi serve:** Ricercatori e uso personale.
-  * **Link:** [Product Hunt](https://www.producthunt.com/products/fack-d)
+Nessun nuovo tool AI rilevante nelle ultime 24 ore.
