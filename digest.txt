@@ -1,3 +1,21 @@
-🛠️ *Nuovi tool AI del 23/11/2026*
+🛠️ *Nuovi tool AI del 24/11/2026*
 
-Nessun nuovo tool AI rilevante nelle ultime 24 ore.
+* **Claude Ship** (Anthropic)
+  * **Cosa fa**: Tool per sviluppatori che permette agli agenti AI di revisionare, correggere e approvare in autonomia le modifiche al codice (es. approvare routine di codice generate automaticamente).
+  * **A chi serve**: Sviluppatori.
+  * **Fonte**: [TechCrunch](https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/)
+
+* **AI Mode** (Google)
+  * **Cosa fa**: Aggiornamento della modalità AI di Google Search che ora si collega a Google Drive, Wallet e all'app Gemini per offrire risposte più personalizzate basate sui dati dell'utente (es. recuperare informazioni dai propri documenti o pagamenti).
+  * **A chi serve**: Uso personale e marketer.
+  * **Fonte**: [TechCrunch](https://techcrunch.com/2026/11/23/google-searchs-ai-mode-can-now-tap-into-drive-and-wallet-for-more-personalized-responses/)
+
+* **Shirudo** (OpenAI e Cisco)
+  * **Cosa fa**: Runtime open-source per Linux che aiuta i team a proteggere i sistemi in esecuzione durante l'applicazione di patch (es. schermare un server Linux non ancora aggiornato).
+  * **A chi serve**: Sviluppatori e amministratori di sistema.
+  * **Fonte**: [OpenAI](https://openai.com/index/introducing-shirudo)
+
+* **Inkling 2 Mini**
+  * **Cosa fa**: Modello a 26B parametri progettato per scrivere codice direttamente sul proprio laptop (es. generare script di programmazione in locale).
+  * **A chi serve**: Sviluppatori.
+  * **Fonte**: [Product Hunt](https://www.producthunt.com/products/tinker-2)
