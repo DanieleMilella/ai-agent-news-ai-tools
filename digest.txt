@@ -1,21 +1,19 @@
-🛠️ *Nuovi tool AI del 24/11/2026*
+🛠️ *Nuovi tool AI del 25/11/2026*
 
-* **Claude Ship** (Anthropic)
-  * **Cosa fa**: Tool per sviluppatori che permette agli agenti AI di revisionare, correggere e approvare in autonomia le modifiche al codice (es. approvare routine di codice generate automaticamente).
-  * **A chi serve**: Sviluppatori.
-  * **Fonte**: [TechCrunch](https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/)
+Ecco il bollettino dei nuovi tool AI delle ultime 24 ore:
 
-* **AI Mode** (Google)
-  * **Cosa fa**: Aggiornamento della modalità AI di Google Search che ora si collega a Google Drive, Wallet e all'app Gemini per offrire risposte più personalizzate basate sui dati dell'utente (es. recuperare informazioni dai propri documenti o pagamenti).
-  * **A chi serve**: Uso personale e marketer.
-  * **Fonte**: [TechCrunch](https://techcrunch.com/2026/11/23/google-searchs-ai-mode-can-now-tap-into-drive-and-wallet-for-more-personalized-responses/)
+* **GPT-6** (OpenAI)
+  * **Cosa fa**: Modello di intelligenza artificiale avanzato in grado di progettare strutture e sequenze proteiche tramite ragionamento e codice (es. test di laboratorio hanno dimostrato la capacità di legame su cinque target).
+  * **A chi serve**: Ricercatori e scienziati nel campo delle biotecnologie e della medicina.
+  * **Cosa lo distingue**: Dimostra capacità intrinseche avanzate di design proteico.
+  * [Fonte](https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities)
 
-* **Shirudo** (OpenAI e Cisco)
-  * **Cosa fa**: Runtime open-source per Linux che aiuta i team a proteggere i sistemi in esecuzione durante l'applicazione di patch (es. schermare un server Linux non ancora aggiornato).
-  * **A chi serve**: Sviluppatori e amministratori di sistema.
-  * **Fonte**: [OpenAI](https://openai.com/index/introducing-shirudo)
+* **Pinned**
+  * **Cosa fa**: Chiede alla città dove andare la sera fuori con gli amici (es. consiglia locali e attività urbane).
+  * **A chi serve**: Uso personale e gruppi di amici.
+  * [Fonte](https://www.producthunt.com/products/pinned?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed)
 
-* **Inkling 2 Mini**
-  * **Cosa fa**: Modello a 26B parametri progettato per scrivere codice direttamente sul proprio laptop (es. generare script di programmazione in locale).
-  * **A chi serve**: Sviluppatori.
-  * **Fonte**: [Product Hunt](https://www.producthunt.com/products/tinker-2)
+* **Agenda Hero Magic Labs**
+  * **Cosa fa**: Gestisce agende e calendari applicandosi a qualsiasi schedule, layout o stile (es. riorganizza la pianificazione settimanale secondo preferenze grafiche o strutturali).
+  * **A chi serve**: Professionisti, studenti e uso personale per la pianificazione.
+  * [Fonte](https://www.producthunt.com/products/agenda-hero-magic?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed)
