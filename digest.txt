@@ -1,19 +1,28 @@
-🛠️ *Nuovi tool AI del 25/11/2026*
+🛠️ *Nuovi tool AI del 26/11/2026*
 
-Ecco il bollettino dei nuovi tool AI delle ultime 24 ore:
+Ecco il bollettino giornaliero dei nuovi tool AI:
 
-* **GPT-6** (OpenAI)
-  * **Cosa fa**: Modello di intelligenza artificiale avanzato in grado di progettare strutture e sequenze proteiche tramite ragionamento e codice (es. test di laboratorio hanno dimostrato la capacità di legame su cinque target).
-  * **A chi serve**: Ricercatori e scienziati nel campo delle biotecnologie e della medicina.
-  * **Cosa lo distingue**: Dimostra capacità intrinseche avanzate di design proteico.
-  * [Fonte](https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities)
+* **Falcon** (di Vybe)
+  - **Cosa fa:** Analizza gratuitamente i concorrenti aziendali ed esegue azioni di lavoro basate su tali analisi (es. studiare le strategie di prezzo di un competitor).
+  - **A chi serve:** Marketer e imprenditori.
+  - **Link:** [Product Hunt](https://www.producthunt.com/products/vybe-4)
 
-* **Pinned**
-  * **Cosa fa**: Chiede alla città dove andare la sera fuori con gli amici (es. consiglia locali e attività urbane).
-  * **A chi serve**: Uso personale e gruppi di amici.
-  * [Fonte](https://www.producthunt.com/products/pinned?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed)
+* **MAGI-2** (di Sand AI)
+  - **Cosa fa:** È un modello da 480B parametri per la generazione di video cinematografici (es. creare sequenze video partendo da input complessi).
+  - **A chi serve:** Creator, designer e videomaker.
+  - **Link:** [Product Hunt](https://www.producthunt.com/products/magi-1)
 
-* **Agenda Hero Magic Labs**
-  * **Cosa fa**: Gestisce agende e calendari applicandosi a qualsiasi schedule, layout o stile (es. riorganizza la pianificazione settimanale secondo preferenze grafiche o strutturali).
-  * **A chi serve**: Professionisti, studenti e uso personale per la pianificazione.
-  * [Fonte](https://www.producthunt.com/products/agenda-hero-magic?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed)
+* **OpenEight**
+  - **Cosa fa:** Funziona come livello di controllo deterministico per agenti AI (es. gestire flussi di lavoro automatizzati con regole rigide).
+  - **A chi serve:** Sviluppatori.
+  - **Link:** [Product Hunt](https://www.producthunt.com/products/openeight)
+
+* **Omi X 2.0**
+  - **Cosa fa:** Costruisce applicazioni e porta idee di business direttamente in produzione (es. trasformare un'idea di software in un prodotto live).
+  - **A chi serve:** Sviluppatori e founder.
+  - **Link:** [Product Hunt](https://www.producthunt.com/products/omi-x)
+
+* **Statefold**
+  - **Cosa fa:** Gestisce agenti di codifica che continuano a lavorare in autonomia anche quando non si è al computer (es. scrivere o correggere codice durante la notte).
+  - **A chi serve:** Sviluppatori.
+  - **Link:** [Product Hunt](https://www.producthunt.com/products/statefold-2)
