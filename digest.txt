@@ -1,28 +1,23 @@
-🛠️ *Nuovi tool AI del 26/11/2026*
+🛠️ *Nuovi tool AI del 27/11/2026*
 
-Ecco il bollettino giornaliero dei nuovi tool AI:
+Ecco il bollettino giornaliero sui nuovi tool AI:
 
-* **Falcon** (di Vybe)
-  - **Cosa fa:** Analizza gratuitamente i concorrenti aziendali ed esegue azioni di lavoro basate su tali analisi (es. studiare le strategie di prezzo di un competitor).
-  - **A chi serve:** Marketer e imprenditori.
-  - **Link:** [Product Hunt](https://www.producthunt.com/products/vybe-4)
+* **Doodle** 
+  - **Cosa fa:** Un assistente virtuale sotto forma di omino stecchino nella barra delle applicazioni che risponde alle domande (es. chiarire un dubbio rapido mentre si lavora).
+  - **A chi serve:** Uso personale e professionisti.
+  - **Link:** [Product Hunt](https://www.producthunt.com/products/doodle-5)
 
-* **MAGI-2** (di Sand AI)
-  - **Cosa fa:** È un modello da 480B parametri per la generazione di video cinematografici (es. creare sequenze video partendo da input complessi).
-  - **A chi serve:** Creator, designer e videomaker.
-  - **Link:** [Product Hunt](https://www.producthunt.com/products/magi-1)
+* **Claude-Mem Cloud Sync**
+  - **Cosa fa:** Sincronizza la memoria degli agenti IA tra diversi dispositivi (es. passare dal PC di casa al laptop e ritrovare lo stesso contesto).
+  - **A chi serve:** Sviluppatori e utenti di agenti IA.
+  - **Link:** [Product Hunt](https://www.producthunt.com/products/claude-mem)
 
-* **OpenEight**
-  - **Cosa fa:** Funziona come livello di controllo deterministico per agenti AI (es. gestire flussi di lavoro automatizzati con regole rigide).
+* **Superframes**
+  - **Cosa fa:** Un editor video basato su IA in cui si dà un brief a un "regista IA" per editare l'intero video (es. montare automaticamente un clip promozionale).
+  - **A chi serve:** Creator e marketer.
+  - **Link:** [Product Hunt](https://www.producthunt.com/products/superframes-ai-video-editor)
+
+* **Pax by Pydantic**
+  - **Cosa fa:** Un agente di codifica in cui anche la programmazione stessa è gestita tramite plugin (es. scrivere script complessi modulari).
   - **A chi serve:** Sviluppatori.
-  - **Link:** [Product Hunt](https://www.producthunt.com/products/openeight)
-
-* **Omi X 2.0**
-  - **Cosa fa:** Costruisce applicazioni e porta idee di business direttamente in produzione (es. trasformare un'idea di software in un prodotto live).
-  - **A chi serve:** Sviluppatori e founder.
-  - **Link:** [Product Hunt](https://www.producthunt.com/products/omi-x)
-
-* **Statefold**
-  - **Cosa fa:** Gestisce agenti di codifica che continuano a lavorare in autonomia anche quando non si è al computer (es. scrivere o correggere codice durante la notte).
-  - **A chi serve:** Sviluppatori.
-  - **Link:** [Product Hunt](https://www.producthunt.com/products/statefold-2)
+  - **Link:** [Product Hunt](https://www.producthunt.com/products/pydantic)
