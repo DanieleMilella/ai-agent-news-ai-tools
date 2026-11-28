@@ -1,23 +1,22 @@
-🛠️ *Nuovi tool AI del 27/11/2026*
+🛠️ *Nuovi tool AI del 28/11/2026*
 
-Ecco il bollettino giornaliero sui nuovi tool AI:
+* **Depost AI**
+  1. **Produttore:** Non specificato.
+  2. **Cosa fa:** Agente AI per LinkedIn che impara cosa funziona per il tuo brand, ad esempio automatizzando e ottimizzando la creazione di post aziendali.
+  3. **A chi serve:** Marketer e professionisti.
+  4. **Cosa lo distingue:** Si adatta specificamente allo stile del brand su LinkedIn.
+  5. **Link:** [Depost AI](https://www.producthunt.com/products/depost-ai)
 
-* **Doodle** 
-  - **Cosa fa:** Un assistente virtuale sotto forma di omino stecchino nella barra delle applicazioni che risponde alle domande (es. chiarire un dubbio rapido mentre si lavora).
-  - **A chi serve:** Uso personale e professionisti.
-  - **Link:** [Product Hunt](https://www.producthunt.com/products/doodle-5)
+* **Woomool**
+  1. **Produttore:** Non specificato.
+  2. **Cosa fa:** Canvas basato su intelligenza artificiale per visualizzare e organizzare le idee, ad esempio creando mappe concettuali dinamiche da appunti sparsi.
+  3. **A chi serve:** Designer, creativi e uso personale.
+  4. **Cosa lo distingue:** Rende tangibile il processo di pensiero.
+  5. **Link:** [Woomool](https://www.producthunt.com/products/woomool)
 
-* **Claude-Mem Cloud Sync**
-  - **Cosa fa:** Sincronizza la memoria degli agenti IA tra diversi dispositivi (es. passare dal PC di casa al laptop e ritrovare lo stesso contesto).
-  - **A chi serve:** Sviluppatori e utenti di agenti IA.
-  - **Link:** [Product Hunt](https://www.producthunt.com/products/claude-mem)
-
-* **Superframes**
-  - **Cosa fa:** Un editor video basato su IA in cui si dà un brief a un "regista IA" per editare l'intero video (es. montare automaticamente un clip promozionale).
-  - **A chi serve:** Creator e marketer.
-  - **Link:** [Product Hunt](https://www.producthunt.com/products/superframes-ai-video-editor)
-
-* **Pax by Pydantic**
-  - **Cosa fa:** Un agente di codifica in cui anche la programmazione stessa è gestita tramite plugin (es. scrivere script complessi modulari).
-  - **A chi serve:** Sviluppatori.
-  - **Link:** [Product Hunt](https://www.producthunt.com/products/pydantic)
+* **SessionGraph**
+  1. **Produttore:** Non specificato.
+  2. **Cosa fa:** Visualizza tutte le sessioni di coding agent in un unico grafico interattivo, ad esempio per tracciare lo storico dei prompt e delle modifiche di un assistente di programmazione.
+  3. **A chi serve:** Sviluppatori.
+  4. **Cosa lo distingue:** Offre una visione d'insieme grafica delle sessioni di sviluppo AI.
+  5. **Link:** [SessionGraph](https://sessiongraph.ai/)
