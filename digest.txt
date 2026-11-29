@@ -1,22 +1,26 @@
-🛠️ *Nuovi tool AI del 28/11/2026*
+🛠️ *Nuovi tool AI del 29/11/2026*
 
-* **Depost AI**
-  1. **Produttore:** Non specificato.
-  2. **Cosa fa:** Agente AI per LinkedIn che impara cosa funziona per il tuo brand, ad esempio automatizzando e ottimizzando la creazione di post aziendali.
-  3. **A chi serve:** Marketer e professionisti.
-  4. **Cosa lo distingue:** Si adatta specificamente allo stile del brand su LinkedIn.
-  5. **Link:** [Depost AI](https://www.producthunt.com/products/depost-ai)
+* **RankTheSearch** (Product Hunt)
+  * **Cosa fa**: Genera post TikTok ottimizzati su ciò che gli acquirenti stanno già cercando.
+  * **A chi serve**: Marketer e creator.
+  * **Link**: [Product Hunt](https://www.producthunt.com/products/rankthesearch)
 
-* **Woomool**
-  1. **Produttore:** Non specificato.
-  2. **Cosa fa:** Canvas basato su intelligenza artificiale per visualizzare e organizzare le idee, ad esempio creando mappe concettuali dinamiche da appunti sparsi.
-  3. **A chi serve:** Designer, creativi e uso personale.
-  4. **Cosa lo distingue:** Rende tangibile il processo di pensiero.
-  5. **Link:** [Woomool](https://www.producthunt.com/products/woomool)
+* **OpenCrawl** (Product Hunt)
+  * **Cosa fa**: Funziona come una modalità multiplayer per agenti di codifica.
+  * **A chi serve**: Sviluppatori.
+  * **Link**: [Product Hunt](https://www.producthunt.com/products/opencrawl)
 
-* **SessionGraph**
-  1. **Produttore:** Non specificato.
-  2. **Cosa fa:** Visualizza tutte le sessioni di coding agent in un unico grafico interattivo, ad esempio per tracciare lo storico dei prompt e delle modifiche di un assistente di programmazione.
-  3. **A chi serve:** Sviluppatori.
-  4. **Cosa lo distingue:** Offre una visione d'insieme grafica delle sessioni di sviluppo AI.
-  5. **Link:** [SessionGraph](https://sessiongraph.ai/)
+* **Stacktrace** (Product Hunt)
+  * **Cosa fa**: Offre controllo in tempo reale e barriere di sicurezza (guardrails) per agenti AI.
+  * **A chi serve**: Sviluppatori e programmatori.
+  * **Link**: [Product Hunt](https://www.producthunt.com/products/stacktrace)
+
+* **Pippin** (Hacker News)
+  * **Cosa fa**: Permette di inviare messaggi ai propri agenti AI da qualsiasi dispositivo.
+  * **A chi serve**: Sviluppatori e uso personale.
+  * **Link**: [Pippin.chat](https://pippin.chat)
+
+* **AffrescoUI** (Hacker News)
+  * **Cosa fa**: App native riprogrammate in Clojure da te o da un'AI mentre sono in esecuzione.
+  * **A chi serve**: Sviluppatori.
+  * **Link**: [GitHub](https://github.com/RiccardoSottini/AffrescoUI)
