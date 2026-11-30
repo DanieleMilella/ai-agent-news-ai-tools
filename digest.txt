@@ -1,26 +1,7 @@
-🛠️ *Nuovi tool AI del 29/11/2026*
+🛠️ *Nuovi tool AI del 30/11/2026*
 
-* **RankTheSearch** (Product Hunt)
-  * **Cosa fa**: Genera post TikTok ottimizzati su ciò che gli acquirenti stanno già cercando.
-  * **A chi serve**: Marketer e creator.
-  * **Link**: [Product Hunt](https://www.producthunt.com/products/rankthesearch)
-
-* **OpenCrawl** (Product Hunt)
-  * **Cosa fa**: Funziona come una modalità multiplayer per agenti di codifica.
-  * **A chi serve**: Sviluppatori.
-  * **Link**: [Product Hunt](https://www.producthunt.com/products/opencrawl)
-
-* **Stacktrace** (Product Hunt)
-  * **Cosa fa**: Offre controllo in tempo reale e barriere di sicurezza (guardrails) per agenti AI.
-  * **A chi serve**: Sviluppatori e programmatori.
-  * **Link**: [Product Hunt](https://www.producthunt.com/products/stacktrace)
-
-* **Pippin** (Hacker News)
-  * **Cosa fa**: Permette di inviare messaggi ai propri agenti AI da qualsiasi dispositivo.
-  * **A chi serve**: Sviluppatori e uso personale.
-  * **Link**: [Pippin.chat](https://pippin.chat)
-
-* **AffrescoUI** (Hacker News)
-  * **Cosa fa**: App native riprogrammate in Clojure da te o da un'AI mentre sono in esecuzione.
-  * **A chi serve**: Sviluppatori.
-  * **Link**: [GitHub](https://github.com/RiccardoSottini/AffrescoUI)
+* **Scholar Search by Context.dev** (produttore: Context.dev)
+  1. **Cosa fa**: Trova paper di ricerca partendo da dettagli vaghi che ricordi a metà. *Esempio*: inserisci una frase confusa e ti restituisce lo studio scientifico corrispondente.
+  2. **A chi serve**: Ricercatori, studenti e accademici.
+  3. **Cosa lo distingue**: Permette di rintracciare pubblicazioni scientifiche anche senza ricordare il titolo esatto o gli autori.
+  4. **Link**: [Product Hunt](https://www.producthunt.com/products/context-dev)
