@@ -1,7 +1,16 @@
-🛠️ *Nuovi tool AI del 30/11/2026*
+🛠️ *Nuovi tool AI del 01/12/2026*
 
-* **Scholar Search by Context.dev** (produttore: Context.dev)
-  1. **Cosa fa**: Trova paper di ricerca partendo da dettagli vaghi che ricordi a metà. *Esempio*: inserisci una frase confusa e ti restituisce lo studio scientifico corrispondente.
-  2. **A chi serve**: Ricercatori, studenti e accademici.
-  3. **Cosa lo distingue**: Permette di rintracciare pubblicazioni scientifiche anche senza ricordare il titolo esatto o gli autori.
-  4. **Link**: [Product Hunt](https://www.producthunt.com/products/context-dev)
+Ecco i principali nuovi tool AI emersi nelle ultime 24 ore:
+
+*   **Mistral Clipstral** (Mistral): Modello open da 1.2B per il recupero multimodale. Aiuta gli sviluppatori a indicizzare e cercare contenuti multimediali. [Link](https://www.producthunt.com/r/p/1337127?app_id=339)
+*   **AWS Quick Docs, Sheets & Slides** (Amazon): Alternativa AI-native a Microsoft Office dotata di agenti attivi ("Quick"). Per uso professionale, crea e gestisce documenti aziendali. [Link](https://www.producthunt.com/r/p/1337958?app_id=339)
+*   **Tally**: Traccia le spese personali tramite intelligenza artificiale. Utile per il monitoraggio finanziario quotidiano. [Link](https://www.producthunt.com/r/p/1337667?app_id=339)
+*   **Reckon**: Calcolatore basato su linguaggio naturale. Serve a elaborare formule o calcoli complessi scrivendoli in parole semplici. [Link](https://www.producthunt.com/r/p/1337153?app_id=339)
+*   **Tably**: Autocompletamento che impara dal tuo lavoro. Utile per chi scrive molto e vuole predizioni di testo personalizzate sul proprio stile. [Link](https://www.producthunt.com/r/p/1337572?app_id=339)
+*   **Browser Layer**: Browser a riga di comando progettato per agenti AI. Utile per sviluppatori che testano flussi automatizzati sul Web. [Link](https://www.producthunt.com/r/p/1337380?app_id=339)
+*   **Inba**: Chat di gruppo in cui diversi agenti AI condividono lo stesso contesto. Utile per coordinare più assistenti su progetti complessi. [Link](https://www.producthunt.com/r/p/1337804?app_id=339)
+*   **Xiaomi-Lens-0** (Xiaomi): Modello open da 4B che individua oggetti a livello di pixel. Utile per computer vision avanzata e sviluppatori. [Link](https://www.producthunt.com/r/p/1337041?app_id=339)
+*   **Besydr**: Supervisore self-learning per agenti di scrittura codice. Aiuta gli sviluppatori a monitorare e correggere i task di coding automatizzati. [Link](https://www.producthunt.com/r/p/1337907?app_id=339)
+*   **Aulopolis 2.0**: Trasforma idee in presentazioni web interattive tramite AI, ideale per marketer e formatori. [Link](https://www.producthunt.com/r/p/1337901?app_id=339)
+*   **Wrap**: Registratore per Mac che memorizza le azioni compiute dall'utente per uso personale e produttività. [Link](https://www.producthunt.com/r/p/1337046?app_id=339)
+*   **Orchestra Personal**: Fornisce una memoria condivisa unica per chat AI, sessioni di codice e file, ideale per uso personale. [Link](https://www.producthunt.com/r/p/1337717?app_id=339)
