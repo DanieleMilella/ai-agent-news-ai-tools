@@ -1,16 +1,28 @@
-🛠️ *Nuovi tool AI del 01/12/2026*
+🛠️ *Nuovi tool AI del 02/12/2026*
 
-Ecco i principali nuovi tool AI emersi nelle ultime 24 ore:
+* **Amazon Ergo** (AWS)
+  * **Cosa fa**: Modello di codifica open-weight che genera codice a oltre 400 token/sec, es. per accelerare lo sviluppo software proteggendo i dati aziendali.
+  * **A chi serve**: Sviluppatori ed aziende.
+  * **Distinzione**: Primo modello open-weight sviluppato internamente da Amazon, pensato per proteggere i prompt aziendali.
+  * [Link](https://www.producthunt.com/products/amazon-ergo)
 
-*   **Mistral Clipstral** (Mistral): Modello open da 1.2B per il recupero multimodale. Aiuta gli sviluppatori a indicizzare e cercare contenuti multimediali. [Link](https://www.producthunt.com/r/p/1337127?app_id=339)
-*   **AWS Quick Docs, Sheets & Slides** (Amazon): Alternativa AI-native a Microsoft Office dotata di agenti attivi ("Quick"). Per uso professionale, crea e gestisce documenti aziendali. [Link](https://www.producthunt.com/r/p/1337958?app_id=339)
-*   **Tally**: Traccia le spese personali tramite intelligenza artificiale. Utile per il monitoraggio finanziario quotidiano. [Link](https://www.producthunt.com/r/p/1337667?app_id=339)
-*   **Reckon**: Calcolatore basato su linguaggio naturale. Serve a elaborare formule o calcoli complessi scrivendoli in parole semplici. [Link](https://www.producthunt.com/r/p/1337153?app_id=339)
-*   **Tably**: Autocompletamento che impara dal tuo lavoro. Utile per chi scrive molto e vuole predizioni di testo personalizzate sul proprio stile. [Link](https://www.producthunt.com/r/p/1337572?app_id=339)
-*   **Browser Layer**: Browser a riga di comando progettato per agenti AI. Utile per sviluppatori che testano flussi automatizzati sul Web. [Link](https://www.producthunt.com/r/p/1337380?app_id=339)
-*   **Inba**: Chat di gruppo in cui diversi agenti AI condividono lo stesso contesto. Utile per coordinare più assistenti su progetti complessi. [Link](https://www.producthunt.com/r/p/1337804?app_id=339)
-*   **Xiaomi-Lens-0** (Xiaomi): Modello open da 4B che individua oggetti a livello di pixel. Utile per computer vision avanzata e sviluppatori. [Link](https://www.producthunt.com/r/p/1337041?app_id=339)
-*   **Besydr**: Supervisore self-learning per agenti di scrittura codice. Aiuta gli sviluppatori a monitorare e correggere i task di coding automatizzati. [Link](https://www.producthunt.com/r/p/1337907?app_id=339)
-*   **Aulopolis 2.0**: Trasforma idee in presentazioni web interattive tramite AI, ideale per marketer e formatori. [Link](https://www.producthunt.com/r/p/1337901?app_id=339)
-*   **Wrap**: Registratore per Mac che memorizza le azioni compiute dall'utente per uso personale e produttività. [Link](https://www.producthunt.com/r/p/1337046?app_id=339)
-*   **Orchestra Personal**: Fornisce una memoria condivisa unica per chat AI, sessioni di codice e file, ideale per uso personale. [Link](https://www.producthunt.com/r/p/1337717?app_id=339)
+* **Dots** (OpenAI)
+  * **Cosa fa**: Assistente integrato in ChatGPT Plus che gestisce compiti quotidiani e lavora tra le app, es. organizzare la routine lavorativa.
+  * **A chi serve**: Uso personale e professionisti.
+  * **Distinzione**: Offre un assistente proattivo direttamente nell'app mobile e sul web di ChatGPT.
+  * [Link](https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/)
+
+* **Phanera**
+  * **Cosa fa**: Personae AI open-source per testare l'usabilità di siti web, es. simulare il comportamento degli utenti su una landing page.
+  * **A chi serve**: Designer e marketer.
+  * [Link](https://www.producthunt.com/products/phanera)
+
+* **Atelier Social MCP**
+  * **Cosa fa**: Permette a un agente AI di gestire i social media, es. pubblicare post automaticamente.
+  * **A chi serve**: Marketer e creator.
+  * [Link](https://www.producthunt.com/products/atelier-social-mcp)
+
+* **REA Cloud**
+  * **Cosa fa**: Effettua il reverse engineering di software direttamente nel browser, es. analizzare il codice di un'applicazione web.
+  * **A chi serve**: Sviluppatori.
+  * [Link](https://www.producthunt.com/products/rea-cloud)
