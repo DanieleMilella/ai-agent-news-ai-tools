@@ -1,28 +1,44 @@
-🛠️ *Nuovi tool AI del 02/12/2026*
+🛠️ *Nuovi tool AI del 03/12/2026*
 
-* **Amazon Ergo** (AWS)
-  * **Cosa fa**: Modello di codifica open-weight che genera codice a oltre 400 token/sec, es. per accelerare lo sviluppo software proteggendo i dati aziendali.
-  * **A chi serve**: Sviluppatori ed aziende.
-  * **Distinzione**: Primo modello open-weight sviluppato internamente da Amazon, pensato per proteggere i prompt aziendali.
-  * [Link](https://www.producthunt.com/products/amazon-ergo)
+Ecco il bollettino giornaliero sui nuovi tool AI:
 
-* **Dots** (OpenAI)
-  * **Cosa fa**: Assistente integrato in ChatGPT Plus che gestisce compiti quotidiani e lavora tra le app, es. organizzare la routine lavorativa.
-  * **A chi serve**: Uso personale e professionisti.
-  * **Distinzione**: Offre un assistente proattivo direttamente nell'app mobile e sul web di ChatGPT.
-  * [Link](https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/)
+* **Dew** (produttore: Dew)
+  1. **Cosa fa**: Un browser web alternativo ad Arc integrato con agenti IA. Esempio: gestire la navigazione e automatizzare attività web tramite comandi agli agenti.
+  2. **A chi serve**: Uso personale e marketer.
+  3. **Cosa lo distingue**: Offre un'esperienza simile ad Arc nativa per agenti IA (attualmente disponibile su Mac).
+  4. [Link](https://techcrunch.com/2026/12/03/dews-new-browser-is-an-arc-alternative-featuring-ai-agents/)
 
-* **Phanera**
-  * **Cosa fa**: Personae AI open-source per testare l'usabilità di siti web, es. simulare il comportamento degli utenti su una landing page.
-  * **A chi serve**: Designer e marketer.
-  * [Link](https://www.producthunt.com/products/phanera)
+* **VoxFusion Command Mode**
+  1. **Cosa fa**: Consente di impartire comandi vocali in qualsiasi applicazione utilizzando i propri CLI IA locali. Esempio: dettare comandi di sviluppo direttamente nell'editor.
+  2. **A chi serve**: Sviluppatori.
+  3. [Link](https://www.producthunt.com/products/voxfusion)
 
-* **Atelier Social MCP**
-  * **Cosa fa**: Permette a un agente AI di gestire i social media, es. pubblicare post automaticamente.
-  * **A chi serve**: Marketer e creator.
-  * [Link](https://www.producthunt.com/products/atelier-social-mcp)
+* **CLIPZO**
+  1. **Cosa fa**: Anima qualsiasi elemento partendo da una singola frase di testo. Esempio: generare un'animazione grafica descrivendola a parole.
+  2. **A chi serve**: Designer e creativi.
+  4. [Link](https://www.producthunt.com/products/clipzo)
 
-* **REA Cloud**
-  * **Cosa fa**: Effettua il reverse engineering di software direttamente nel browser, es. analizzare il codice di un'applicazione web.
-  * **A chi serve**: Sviluppatori.
-  * [Link](https://www.producthunt.com/products/rea-cloud)
+* **Dark Studio**
+  1. **Cosa fa**: Converte gli agenti IA in editor video esperti. Esempio: delegare il montaggio e la post-produzione video a un agente intelligente.
+  3. **A chi serve**: Creator e video editor.
+  5. [Link](https://www.producthunt.com/products/dark-studio)
+
+* **Reverbot**
+  1. **Cosa fa**: Assistente vocale hands-free che risponde direttamente negli auricolari. Esempio: ricevere informazioni e risposte al volo mentre si cammina.
+  3. **A chi serve**: Uso personale.
+  5. [Link](https://www.producthunt.com/products/reverbot)
+
+* **siliXon**
+  1. **Cosa fa**: Permette di progettare e ordinare circuiti stampati interagendo con ChatGPT o Claude. Esempio: creare lo schema di un PCB tramite chat.
+  3. **A chi serve**: Sviluppatori e ingegneri.
+  5. [Link](https://www.producthunt.com/products/silixon)
+
+* **Waku Agent**
+  1. **Cosa fa**: Sincronizza le preferenze e i comandi vocali su telefono in modo che ogni agente IA se ne ricordi. Esempio: dettare un'istruzione una sola volta per aggiornare tutti i bot.
+  3. **A chi serve**: Uso personale e sviluppatori.
+  5. [Link](https://www.producthunt.com/products/waku-one)
+
+* **Aera**
+  1. **Cosa fa**: Fornisce un team di agenti IA personalizzati progettati per svolgere lavoro reale. Esempio: automatizzare flussi di lavoro complessi aziendali.
+  3. **A chi serve**: Aziende e marketer.
+  5. [Link](https://www.producthunt.com/products/aera-browser)
