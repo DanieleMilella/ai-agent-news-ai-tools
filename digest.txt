@@ -1,44 +1,31 @@
-🛠️ *Nuovi tool AI del 03/12/2026*
+🛠️ *Nuovi tool AI del 04/12/2026*
 
-Ecco il bollettino giornaliero sui nuovi tool AI:
+Ecco il bollettino dei nuovi tool AI rilevanti:
 
-* **Dew** (produttore: Dew)
-  1. **Cosa fa**: Un browser web alternativo ad Arc integrato con agenti IA. Esempio: gestire la navigazione e automatizzare attività web tramite comandi agli agenti.
-  2. **A chi serve**: Uso personale e marketer.
-  3. **Cosa lo distingue**: Offre un'esperienza simile ad Arc nativa per agenti IA (attualmente disponibile su Mac).
-  4. [Link](https://techcrunch.com/2026/12/03/dews-new-browser-is-an-arc-alternative-featuring-ai-agents/)
+* **Dew**: Browser web alternativo ad Arc integrato con agenti IA (disponibile per Mac). 
+  - *A chi serve*: Uso personale, power user.
+  - [Fonte](https://techcrunch.com/2026/12/03/dews-new-browser-is-an-arc-alternative-featuring-ai-agents/)
 
-* **VoxFusion Command Mode**
-  1. **Cosa fa**: Consente di impartire comandi vocali in qualsiasi applicazione utilizzando i propri CLI IA locali. Esempio: dettare comandi di sviluppo direttamente nell'editor.
-  2. **A chi serve**: Sviluppatori.
-  3. [Link](https://www.producthunt.com/products/voxfusion)
+* **Deeta**: Tool che memorizza e gestisce le informazioni chiave sui tuoi contatti.
+  - *A chi serve*: Marketer, professionisti, uso personale.
+  - [Fonte](https://www.producthunt.com/products/deeta)
 
-* **CLIPZO**
-  1. **Cosa fa**: Anima qualsiasi elemento partendo da una singola frase di testo. Esempio: generare un'animazione grafica descrivendola a parole.
-  2. **A chi serve**: Designer e creativi.
-  4. [Link](https://www.producthunt.com/products/clipzo)
+* **MAI Transcribe 2.5**: Servizio di trascrizione speech-to-text per 65 lingue.
+  - *A chi serve*: Ricercatori, creatori di contenuti, sviluppatori.
+  - [Fonte](https://www.producthunt.com/products/mai-image-2-3)
 
-* **Dark Studio**
-  1. **Cosa fa**: Converte gli agenti IA in editor video esperti. Esempio: delegare il montaggio e la post-produzione video a un agente intelligente.
-  3. **A chi serve**: Creator e video editor.
-  5. [Link](https://www.producthunt.com/products/dark-studio)
+* **CLIPZO**: Tool che anima qualsiasi elemento tramite un prompt testuale.
+  - *A chi serve*: Designer, content creator.
+  - [Fonte](https://www.producthunt.com/products/clipzo)
 
-* **Reverbot**
-  1. **Cosa fa**: Assistente vocale hands-free che risponde direttamente negli auricolari. Esempio: ricevere informazioni e risposte al volo mentre si cammina.
-  3. **A chi serve**: Uso personale.
-  5. [Link](https://www.producthunt.com/products/reverbot)
+* **Loupe**: Agente IA per Mac che corregge i bug di un'applicazione indicandola direttamente con il puntatore.
+  - *A chi serve*: Sviluppatori, tester.
+  - [Fonte](https://www.producthunt.com/products/loupe-7)
 
-* **siliXon**
-  1. **Cosa fa**: Permette di progettare e ordinare circuiti stampati interagendo con ChatGPT o Claude. Esempio: creare lo schema di un PCB tramite chat.
-  3. **A chi serve**: Sviluppatori e ingegneri.
-  5. [Link](https://www.producthunt.com/products/silixon)
+* **Trotta Mail**: Servizio email per agenti IA dotato di filtri preventivi prima della lettura.
+  - *A chi serve*: Sviluppatori, aziende.
+  - [Fonte](https://www.producthunt.com/products/trotta)
 
-* **Waku Agent**
-  1. **Cosa fa**: Sincronizza le preferenze e i comandi vocali su telefono in modo che ogni agente IA se ne ricordi. Esempio: dettare un'istruzione una sola volta per aggiornare tutti i bot.
-  3. **A chi serve**: Uso personale e sviluppatori.
-  5. [Link](https://www.producthunt.com/products/waku-one)
-
-* **Aera**
-  1. **Cosa fa**: Fornisce un team di agenti IA personalizzati progettati per svolgere lavoro reale. Esempio: automatizzare flussi di lavoro complessi aziendali.
-  3. **A chi serve**: Aziende e marketer.
-  5. [Link](https://www.producthunt.com/products/aera-browser)
+* **Doodle 1.0**: Tool per Windows per interagire vocalmente con qualsiasi applicazione, generare note di riunioni e apprendere competenze.
+  - *A chi serve*: Uso personale, professionisti.
+  - [Fonte](https://www.producthunt.com/products/doodle-5)
