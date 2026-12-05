@@ -1,31 +1,23 @@
-🛠️ *Nuovi tool AI del 04/12/2026*
+🛠️ *Nuovi tool AI del 05/12/2026*
 
-Ecco il bollettino dei nuovi tool AI rilevanti:
+Buongiorno! Ecco il bollettino dei nuovi tool AI delle ultime 24 ore:
 
-* **Dew**: Browser web alternativo ad Arc integrato con agenti IA (disponibile per Mac). 
-  - *A chi serve*: Uso personale, power user.
-  - [Fonte](https://techcrunch.com/2026/12/03/dews-new-browser-is-an-arc-alternative-featuring-ai-agents/)
+*   **Doodle 1.0 for Windows**
+    *   **Cosa fa:** Permette di parlare all'interno di qualsiasi applicazione per generare note di riunione e apprendere nuove competenze.
+    *   **A chi serve:** Professionisti e uso personale.
+    *   **Link:** [Product Hunt](https://www.producthunt.com/products/doodle-5)
 
-* **Deeta**: Tool che memorizza e gestisce le informazioni chiave sui tuoi contatti.
-  - *A chi serve*: Marketer, professionisti, uso personale.
-  - [Fonte](https://www.producthunt.com/products/deeta)
+*   **Propello**
+    *   **Cosa fa:** Converte un abbonamento a Claude o Codex in un costruttore di applicazioni simile a Lovable.
+    *   **A chi serve:** Sviluppatori e creatori di app.
+    *   **Link:** [Product Hunt](https://www.producthunt.com/products/propello-2)
 
-* **MAI Transcribe 2.5**: Servizio di trascrizione speech-to-text per 65 lingue.
-  - *A chi serve*: Ricercatori, creatori di contenuti, sviluppatori.
-  - [Fonte](https://www.producthunt.com/products/mai-image-2-3)
+*   **Experiential Observability**
+    *   **Cosa fa:** Fornisce osservabilità nativa per agenti AI ("agent first observability").
+    *   **A chi serve:** Sviluppatori e ingegneri software.
+    *   **Link:** [Product Hunt](https://www.producthunt.com/products/experiential-labs)
 
-* **CLIPZO**: Tool che anima qualsiasi elemento tramite un prompt testuale.
-  - *A chi serve*: Designer, content creator.
-  - [Fonte](https://www.producthunt.com/products/clipzo)
-
-* **Loupe**: Agente IA per Mac che corregge i bug di un'applicazione indicandola direttamente con il puntatore.
-  - *A chi serve*: Sviluppatori, tester.
-  - [Fonte](https://www.producthunt.com/products/loupe-7)
-
-* **Trotta Mail**: Servizio email per agenti IA dotato di filtri preventivi prima della lettura.
-  - *A chi serve*: Sviluppatori, aziende.
-  - [Fonte](https://www.producthunt.com/products/trotta)
-
-* **Doodle 1.0**: Tool per Windows per interagire vocalmente con qualsiasi applicazione, generare note di riunioni e apprendere competenze.
-  - *A chi serve*: Uso personale, professionisti.
-  - [Fonte](https://www.producthunt.com/products/doodle-5)
+*   **Loupe**
+    *   **Cosa fa:** Consente di puntare a un'app per Mac affinché un agente AI la corregga.
+    *   **A chi serve:** Sviluppatori e utenti Mac.
+    *   **Link:** [Product Hunt](https://www.producthunt.com/products/loupe-7)
