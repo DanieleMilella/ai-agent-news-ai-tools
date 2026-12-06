@@ -1,23 +1,3 @@
-🛠️ *Nuovi tool AI del 05/12/2026*
+🛠️ *Nuovi tool AI del 06/12/2026*
 
-Buongiorno! Ecco il bollettino dei nuovi tool AI delle ultime 24 ore:
-
-*   **Doodle 1.0 for Windows**
-    *   **Cosa fa:** Permette di parlare all'interno di qualsiasi applicazione per generare note di riunione e apprendere nuove competenze.
-    *   **A chi serve:** Professionisti e uso personale.
-    *   **Link:** [Product Hunt](https://www.producthunt.com/products/doodle-5)
-
-*   **Propello**
-    *   **Cosa fa:** Converte un abbonamento a Claude o Codex in un costruttore di applicazioni simile a Lovable.
-    *   **A chi serve:** Sviluppatori e creatori di app.
-    *   **Link:** [Product Hunt](https://www.producthunt.com/products/propello-2)
-
-*   **Experiential Observability**
-    *   **Cosa fa:** Fornisce osservabilità nativa per agenti AI ("agent first observability").
-    *   **A chi serve:** Sviluppatori e ingegneri software.
-    *   **Link:** [Product Hunt](https://www.producthunt.com/products/experiential-labs)
-
-*   **Loupe**
-    *   **Cosa fa:** Consente di puntare a un'app per Mac affinché un agente AI la corregga.
-    *   **A chi serve:** Sviluppatori e utenti Mac.
-    *   **Link:** [Product Hunt](https://www.producthunt.com/products/loupe-7)
+Nessun nuovo tool AI rilevante nelle ultime 24 ore.
