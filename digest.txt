@@ -1,3 +1,13 @@
-🛠️ *Nuovi tool AI del 07/12/2026*
+🛠️ *Nuovi tool AI del 08/12/2026*
 
-Nessun nuovo tool AI rilevante nelle ultime 24 ore.
+Ecco il bollettino dei nuovi tool AI delle ultime 24 ore:
+
+*   **Ante** (Product Hunt)
+    *   **Cosa fa**: Funziona come una knowledge base progettata specificamente per l'era dell'intelligenza artificiale, organizzando le informazioni aziendali o personali per l'accesso dei sistemi intelligenti.
+    *   **A chi serve**: Team, aziende e sviluppatori.
+    *   **Fonte**: [Link](https://www.producthunt.com/products/ante-3)
+
+*   **Hook Demo** (Product Hunt)
+    *   **Cosa fa**: Taglia e crea contenuti social per la tua applicazione partendo direttamente dai tuoi filmati grezzi. *Esempio:* genera clip promozionali per TikTok o Instagram da una registrazione dello schermo.
+    *   **A chi serve**: Marketer, sviluppatori di app e creator.
+    *   **Fonte**: [Link](https://www.producthunt.com/products/hook-demo)
