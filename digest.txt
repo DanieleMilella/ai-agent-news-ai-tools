@@ -1,13 +1,8 @@
-🛠️ *Nuovi tool AI del 08/12/2026*
+🛠️ *Nuovi tool AI del 09/12/2026*
 
-Ecco il bollettino dei nuovi tool AI delle ultime 24 ore:
-
-*   **Ante** (Product Hunt)
-    *   **Cosa fa**: Funziona come una knowledge base progettata specificamente per l'era dell'intelligenza artificiale, organizzando le informazioni aziendali o personali per l'accesso dei sistemi intelligenti.
-    *   **A chi serve**: Team, aziende e sviluppatori.
-    *   **Fonte**: [Link](https://www.producthunt.com/products/ante-3)
-
-*   **Hook Demo** (Product Hunt)
-    *   **Cosa fa**: Taglia e crea contenuti social per la tua applicazione partendo direttamente dai tuoi filmati grezzi. *Esempio:* genera clip promozionali per TikTok o Instagram da una registrazione dello schermo.
-    *   **A chi serve**: Marketer, sviluppatori di app e creator.
-    *   **Fonte**: [Link](https://www.producthunt.com/products/hook-demo)
+* **Quiver** (Quiver): Un lettore di notizie che usa l'IA on-device per unire e filtrare articoli, podcast e video in un'unica timeline per argomento (es. ordinare le notizie tech del giorno). Utile per uso personale. [Fonte](https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/)
+* **SuperNori** (Nori): Un agente IA per la gestione familiare che pianifica pasti, ordina la spesa e organizza documenti (es. fare una telefonata per prenotare o ordinare la spesa). Utile per uso personale/famiglie. [Fonte](https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/)
+* **Build** (Roblox): Un tool di creazione di giochi tramite IA (ora disponibile negli USA) usato per generare videogiochi da parte dei giocatori. Utile per designer e creatori di contenuti. [Fonte](https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/)
+* **Ask Advisor in Google Analytics** (Google): Uno strumento conversazionale basato su Gemini integrato in Google Analytics per diagnosticare le performance di marketing. Utile per marketer e analisti. [Fonte](https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/)
+* **Exaflop** (Luminal): Uno sciame di agenti di codifica che controllano autonomamente il proprio lavoro. Utile per sviluppatori. [Fonte](https://www.producthunt.com/products/exaflop-by-luminal)
+* **Signal** (Vouch): Un tool che trasforma una singola intervista con un cliente in un'intera campagna di casi studio. Utile per marketer. [Fonte](https://www.producthunt.com/products/vouch-4)
