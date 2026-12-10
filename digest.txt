@@ -1,8 +1,37 @@
-🛠️ *Nuovi tool AI del 09/12/2026*
+🛠️ *Nuovi tool AI del 10/12/2026*
 
-* **Quiver** (Quiver): Un lettore di notizie che usa l'IA on-device per unire e filtrare articoli, podcast e video in un'unica timeline per argomento (es. ordinare le notizie tech del giorno). Utile per uso personale. [Fonte](https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/)
-* **SuperNori** (Nori): Un agente IA per la gestione familiare che pianifica pasti, ordina la spesa e organizza documenti (es. fare una telefonata per prenotare o ordinare la spesa). Utile per uso personale/famiglie. [Fonte](https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/)
-* **Build** (Roblox): Un tool di creazione di giochi tramite IA (ora disponibile negli USA) usato per generare videogiochi da parte dei giocatori. Utile per designer e creatori di contenuti. [Fonte](https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/)
-* **Ask Advisor in Google Analytics** (Google): Uno strumento conversazionale basato su Gemini integrato in Google Analytics per diagnosticare le performance di marketing. Utile per marketer e analisti. [Fonte](https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/)
-* **Exaflop** (Luminal): Uno sciame di agenti di codifica che controllano autonomamente il proprio lavoro. Utile per sviluppatori. [Fonte](https://www.producthunt.com/products/exaflop-by-luminal)
-* **Signal** (Vouch): Un tool che trasforma una singola intervista con un cliente in un'intera campagna di casi studio. Utile per marketer. [Fonte](https://www.producthunt.com/products/vouch-4)
+* **Encore**: Permette a un agent AI di effettuare il deployment direttamente in produzione nel proprio cloud.
+  - *A chi serve*: Sviluppatori.
+  - [Fonte](https://www.producthunt.com/products/encore-3)
+
+* **Crew Chief**: Claude Code agisce da manager scegliendo il modello AI migliore per ogni specifica attività.
+  - *A chi serve*: Sviluppatori.
+  - [Fonte](https://www.producthunt.com/products/crew-chief-2)
+
+* **Dotmail**: Assegna al proprio agent ChatGPT un indirizzo email personale.
+  - *A chi serve*: Uso personale, sviluppatori.
+  - [Fonte](https://www.producthunt.com/products/openai)
+
+* **Laminary**: Sincronizza il lavoro del team facendo in modo che l'AI veda il codice in sospeso, in lavorazione e completato.
+  - *A chi serve*: Sviluppatori.
+  - [Fonte](https://www.producthunt.com/products/laminary)
+
+* **Gemini Minis** (Google): Assistenti AI (come Dots e Muse) progettati per la privacy, il lavoro e il lavoro di squadra.
+  - *A chi serve*: Uso personale, marketer, professionisti.
+  - [Fonte](https://www.producthunt.com/products/g-suite-2)
+
+* **Tavus PAL Portal**: Chiosco AI interattivo che parla, ascolta e prende ordini di persona.
+  - *A chi serve*: Aziende, negozi, ristorazione.
+  - [Fonte](https://www.producthunt.com/products/tavus)
+
+* **MiniMax Code**: Agent desktop e sistema di coding ottimizzato per l'efficienza dei token.
+  - *A chi serve*: Sviluppatori.
+  - [Fonte](https://www.producthunt.com/products/minimax)
+
+* **Ideogram 4.6 Dev**: Modello open-weights per l'editing di immagini eseguibile su 24 GB di VRAM.
+  - *A chi serve*: Developer, designer.
+  - [Fonte](https://www.producthunt.com/products/ideogram)
+
+* **camelRun** (camelAI): Consente di creare rapidamente agenti AI affidabili con qualsiasi modello, con costi nulli quando inattivi.
+  - *A chi serve*: Sviluppatori.
+  - [Fonte](https://www.producthunt.com/products/camelai)
