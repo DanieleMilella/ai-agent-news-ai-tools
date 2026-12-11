@@ -1,37 +1,10 @@
-🛠️ *Nuovi tool AI del 10/12/2026*
+🛠️ *Nuovi tool AI del 11/12/2026*
 
-* **Encore**: Permette a un agent AI di effettuare il deployment direttamente in produzione nel proprio cloud.
-  - *A chi serve*: Sviluppatori.
-  - [Fonte](https://www.producthunt.com/products/encore-3)
+Ecco il bollettino dei nuovi tool AI delle ultime 24 ore:
 
-* **Crew Chief**: Claude Code agisce da manager scegliendo il modello AI migliore per ogni specifica attività.
-  - *A chi serve*: Sviluppatori.
-  - [Fonte](https://www.producthunt.com/products/crew-chief-2)
-
-* **Dotmail**: Assegna al proprio agent ChatGPT un indirizzo email personale.
-  - *A chi serve*: Uso personale, sviluppatori.
-  - [Fonte](https://www.producthunt.com/products/openai)
-
-* **Laminary**: Sincronizza il lavoro del team facendo in modo che l'AI veda il codice in sospeso, in lavorazione e completato.
-  - *A chi serve*: Sviluppatori.
-  - [Fonte](https://www.producthunt.com/products/laminary)
-
-* **Gemini Minis** (Google): Assistenti AI (come Dots e Muse) progettati per la privacy, il lavoro e il lavoro di squadra.
-  - *A chi serve*: Uso personale, marketer, professionisti.
-  - [Fonte](https://www.producthunt.com/products/g-suite-2)
-
-* **Tavus PAL Portal**: Chiosco AI interattivo che parla, ascolta e prende ordini di persona.
-  - *A chi serve*: Aziende, negozi, ristorazione.
-  - [Fonte](https://www.producthunt.com/products/tavus)
-
-* **MiniMax Code**: Agent desktop e sistema di coding ottimizzato per l'efficienza dei token.
-  - *A chi serve*: Sviluppatori.
-  - [Fonte](https://www.producthunt.com/products/minimax)
-
-* **Ideogram 4.6 Dev**: Modello open-weights per l'editing di immagini eseguibile su 24 GB di VRAM.
-  - *A chi serve*: Developer, designer.
-  - [Fonte](https://www.producthunt.com/products/ideogram)
-
-* **camelRun** (camelAI): Consente di creare rapidamente agenti AI affidabili con qualsiasi modello, con costi nulli quando inattivi.
-  - *A chi serve*: Sviluppatori.
-  - [Fonte](https://www.producthunt.com/products/camelai)
+* **Lumo Code**: Offre programmazione AI privata direttamente nel terminale. [Link](https://www.producthunt.com/products/proton-2)
+* **frugl**: Permette di effettuare il fine-tuning di un LLM da 1B direttamente sul proprio computer, senza l'uso di GPU cloud. [Link](https://www.producthunt.com/products/frugl-3)
+* **Brandfetch for ChatGPT**: Integra loghi, colori e font reali di oltre 50 milioni di brand all'interno di ChatGPT. [Link](https://www.producthunt.com/products/brandfetch)
+* **Exa 3.1**: Motore di ricerca ottimizzato per agenti AI, dotato di un indice strutturato più ampio e velocità maggiore. [Link](https://www.producthunt.com/products/exa-ai)
+* **Behavly**: Tool di analisi agentica ed email di ciclo di vita per SaaS. [Link](https://www.producthunt.com/products/behavly-2)
+* **Claude Duet**: Un collega AI che individua automaticamente le attività che richiedono attenzione. [Link](https://www.producthunt.com/products/claude-cowork-plugins)
