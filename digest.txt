@@ -1,10 +1,26 @@
-🛠️ *Nuovi tool AI del 11/12/2026*
+🛠️ *Nuovi tool AI del 12/12/2026*
 
-Ecco il bollettino dei nuovi tool AI delle ultime 24 ore:
+* **GPT-6.3 Astra** (OpenAI)
+  * **Cosa fa:** Nuovo modello di punta di OpenAI in grado di vedere, ascoltare e lavorare per ore su compiti complessi.
+  * **A chi serve:** Utenti e professionisti con carichi di lavoro intensivi.
+  * **Fonte:** [Link](https://openai.com/index/introducing-gpt-6-3-astra)
 
-* **Lumo Code**: Offre programmazione AI privata direttamente nel terminale. [Link](https://www.producthunt.com/products/proton-2)
-* **frugl**: Permette di effettuare il fine-tuning di un LLM da 1B direttamente sul proprio computer, senza l'uso di GPU cloud. [Link](https://www.producthunt.com/products/frugl-3)
-* **Brandfetch for ChatGPT**: Integra loghi, colori e font reali di oltre 50 milioni di brand all'interno di ChatGPT. [Link](https://www.producthunt.com/products/brandfetch)
-* **Exa 3.1**: Motore di ricerca ottimizzato per agenti AI, dotato di un indice strutturato più ampio e velocità maggiore. [Link](https://www.producthunt.com/products/exa-ai)
-* **Behavly**: Tool di analisi agentica ed email di ciclo di vita per SaaS. [Link](https://www.producthunt.com/products/behavly-2)
-* **Claude Duet**: Un collega AI che individua automaticamente le attività che richiedono attenzione. [Link](https://www.producthunt.com/products/claude-cowork-plugins)
+* **SoloRiff**
+  * **Cosa fa:** Agente AI di vendita che individua acquirenti, effettua demo e chiude le trattative.
+  * **A chi serve:** Marketer e team commerciali.
+  * **Fonte:** [Link](https://www.producthunt.com/products/soloriff?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed)
+
+* **Roma**
+  * **Cosa fa:** Funziona come una lista di cose da fare (to-do list) dedicata alla gestione dei propri agenti AI.
+  * **A chi serve:** Sviluppatori e utenti che utilizzano agenti AI.
+  * **Fonte:** [Link](https://www.producthunt.com/products/roma-2?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed)
+
+* **POKO**
+  * **Cosa fa:** Un gatto domestico potenziato da funzionalità AI.
+  * **A chi serve:** Uso personale e appassionati di animali.
+  * **Fonte:** [Link](https://www.producthunt.com/products/poko?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed)
+
+* **Lumo Code**
+  * **Cosa fa:** Tool di intelligenza artificiale per la programmazione privata direttamente nel terminale.
+  * **A chi serve:** Sviluppatori.
+  * **Fonte:** [Link](https://www.producthunt.com/products/proton-2?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed)
