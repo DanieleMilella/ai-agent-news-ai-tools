@@ -1,26 +1,22 @@
-🛠️ *Nuovi tool AI del 12/12/2026*
+🛠️ *Nuovi tool AI del 13/12/2026*
 
-* **GPT-6.3 Astra** (OpenAI)
-  * **Cosa fa:** Nuovo modello di punta di OpenAI in grado di vedere, ascoltare e lavorare per ore su compiti complessi.
-  * **A chi serve:** Utenti e professionisti con carichi di lavoro intensivi.
-  * **Fonte:** [Link](https://openai.com/index/introducing-gpt-6-3-astra)
+Ecco il bollettino giornaliero sui nuovi tool AI:
 
-* **SoloRiff**
-  * **Cosa fa:** Agente AI di vendita che individua acquirenti, effettua demo e chiude le trattative.
-  * **A chi serve:** Marketer e team commerciali.
-  * **Fonte:** [Link](https://www.producthunt.com/products/soloriff?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed)
+* **LittlePost**
+  1. **Nome:** LittlePost
+  2. **Cosa fa:** Permette di parlare al telefono per creare e spedire una vera cartolina fotografica cartacea.
+  3. **A chi serve:** Uso personale.
+  4. **Link:** [Product Hunt](https://www.producthunt.com/products/littlepost)
 
-* **Roma**
-  * **Cosa fa:** Funziona come una lista di cose da fare (to-do list) dedicata alla gestione dei propri agenti AI.
-  * **A chi serve:** Sviluppatori e utenti che utilizzano agenti AI.
-  * **Fonte:** [Link](https://www.producthunt.com/products/roma-2?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed)
+* **Free AI Mastering**
+  1. **Nome:** Free AI Mastering
+  2. **Cosa fa:** Esegue il mastering audio basato su intelligenza artificiale direttamente nel browser.
+  3. **A chi serve:** Creator, musicisti e producer.
+  4. **Cosa lo distingue:** Funziona interamente nel browser senza richiedere l'upload dei file.
+  5. **Link:** [Product Hunt](https://www.producthunt.com/products/free-ai-mastering)
 
 * **POKO**
-  * **Cosa fa:** Un gatto domestico potenziato da funzionalità AI.
-  * **A chi serve:** Uso personale e appassionati di animali.
-  * **Fonte:** [Link](https://www.producthunt.com/products/poko?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed)
-
-* **Lumo Code**
-  * **Cosa fa:** Tool di intelligenza artificiale per la programmazione privata direttamente nel terminale.
-  * **A chi serve:** Sviluppatori.
-  * **Fonte:** [Link](https://www.producthunt.com/products/proton-2?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed)
+  1. **Nome:** POKO
+  2. **Cosa fa:** Offre un gatto domestico potenziato da "superpoteri".
+  3. **A chi serve:** Uso personale e appassionati.
+  4. **Link:** [Product Hunt](https://www.producthunt.com/products/poko)
