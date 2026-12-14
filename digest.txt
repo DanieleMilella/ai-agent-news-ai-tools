@@ -1,22 +1,21 @@
-🛠️ *Nuovi tool AI del 13/12/2026*
+🛠️ *Nuovi tool AI del 14/12/2026*
 
-Ecco il bollettino giornaliero sui nuovi tool AI:
+Ecco il bollettino dei nuovi tool AI delle ultime 24 ore:
 
-* **LittlePost**
-  1. **Nome:** LittlePost
-  2. **Cosa fa:** Permette di parlare al telefono per creare e spedire una vera cartolina fotografica cartacea.
-  3. **A chi serve:** Uso personale.
-  4. **Link:** [Product Hunt](https://www.producthunt.com/products/littlepost)
+* **PixVerse V7** (PixVerse)
+  - **Cosa fa:** Modello AI di punta per la produzione video rapida e precisa. Esempio: genera video fluidi a partire da un prompt testuale.
+  - **A chi serve:** Creator, marketer e video editor.
+  - **Cosa lo distingue:** Focus su velocità e precisione produttiva.
+  - **Link:** [Fonte](https://www.producthunt.com/products/pixverse?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed)
 
-* **Free AI Mastering**
-  1. **Nome:** Free AI Mastering
-  2. **Cosa fa:** Esegue il mastering audio basato su intelligenza artificiale direttamente nel browser.
-  3. **A chi serve:** Creator, musicisti e producer.
-  4. **Cosa lo distingue:** Funziona interamente nel browser senza richiedere l'upload dei file.
-  5. **Link:** [Product Hunt](https://www.producthunt.com/products/free-ai-mastering)
+* **Enio** (Team Enio)
+  - **Cosa fa:** Agente AI locale che esegue azioni direttamente sul computer dell'utente. Esempio: automatizza task operativi sul desktop.
+  - **A chi serve:** Uso personale e professionisti in cerca di automazione.
+  - **Cosa lo distingue:** Funziona localmente sul computer.
+  - **Link:** [Fonte](https://www.producthunt.com/products/enio?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed)
 
-* **POKO**
-  1. **Nome:** POKO
-  2. **Cosa fa:** Offre un gatto domestico potenziato da "superpoteri".
-  3. **A chi serve:** Uso personale e appassionati.
-  4. **Link:** [Product Hunt](https://www.producthunt.com/products/poko)
+* **Google Antigravity v2.39.0** (Google)
+  - **Cosa fa:** Tool che permette di effettuare il fork delle conversazioni e di utilizzare la propria chiave API di Gemini. Esempio: gestire e diramare chat IA personalizzando i crediti API.
+  - **A chi serve:** Sviluppatori e utenti avanzati.
+  - **Cosa lo distingue:** Integrazione della chiave Gemini personale e gestione dei fork.
+  - **Link:** [Fonte](https://www.producthunt.com/products/google-antigravity?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed)
