@@ -1,21 +1,43 @@
-🛠️ *Nuovi tool AI del 14/12/2026*
+🛠️ *Nuovi tool AI del 15/12/2026*
 
 Ecco il bollettino dei nuovi tool AI delle ultime 24 ore:
 
-* **PixVerse V7** (PixVerse)
-  - **Cosa fa:** Modello AI di punta per la produzione video rapida e precisa. Esempio: genera video fluidi a partire da un prompt testuale.
-  - **A chi serve:** Creator, marketer e video editor.
-  - **Cosa lo distingue:** Focus su velocità e precisione produttiva.
-  - **Link:** [Fonte](https://www.producthunt.com/products/pixverse?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed)
+* **Claude Widgets** (Anthropic): Ti permette di chiedere a Claude di creare widget personalizzati (mini-app) per la schermata iniziale di iOS e Android.
+  - **A chi serve**: Uso personale e marketer per creare scorciatoie rapide.
+  - **Link**: [Product Hunt](https://www.producthunt.com/products/claude)
 
-* **Enio** (Team Enio)
-  - **Cosa fa:** Agente AI locale che esegue azioni direttamente sul computer dell'utente. Esempio: automatizza task operativi sul desktop.
-  - **A chi serve:** Uso personale e professionisti in cerca di automazione.
-  - **Cosa lo distingue:** Funziona localmente sul computer.
-  - **Link:** [Fonte](https://www.producthunt.com/products/enio?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed)
+* **Skydive in ChatGPT** (OpenAI): Consente di controllare il proprio Mac parlando o digitando, con un'esecuzione stimata 10 volte più veloce.
+  - **A chi serve**: Sviluppatori e uso personale per velocizzare il flusso di lavoro.
+  - **Link**: [Product Hunt](https://www.producthunt.com/products/openai)
 
-* **Google Antigravity v2.39.0** (Google)
-  - **Cosa fa:** Tool che permette di effettuare il fork delle conversazioni e di utilizzare la propria chiave API di Gemini. Esempio: gestire e diramare chat IA personalizzando i crediti API.
-  - **A chi serve:** Sviluppatori e utenti avanzati.
-  - **Cosa lo distingue:** Integrazione della chiave Gemini personale e gestione dei fork.
-  - **Link:** [Fonte](https://www.producthunt.com/products/google-antigravity?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed)
+* **Nuv1**: Un compagno AI tascabile "fai da te" dotato di un temperamento proprio.
+  - **A chi serve**: Uso personale e appassionati di hardware AI.
+  - **Link**: [Product Hunt](https://www.producthunt.com/products/nuv1)
+
+* **Stoic Browser**: Un browser in cui ogni agente AI ha il proprio spazio di lavoro con accesso autenticato dedicato.
+  - **A chi serve**: Sviluppatori e professionisti.
+  - **Link**: [Product Hunt](https://www.producthunt.com/products/stoic-browser)
+
+* **postmote**: Assegna al tuo agente AI una casella di posta elettronica dedicata.
+  - **A chi serve**: Sviluppatori e aziende.
+  - **Link**: [Product Hunt](https://www.producthunt.com/products/postmote)
+
+* **Sakana Code**: Un agente di codifica progettato specificamente per Sakana Fugu Max.
+  - **A chi serve**: Sviluppatori.
+  - **Link**: [Product Hunt](https://www.producthunt.com/products/sakana-fugu)
+
+* **Rook-1**: Agente di sicurezza sempre attivo che rileva e risolve autonomamente i rischi nel codice sorgente.
+  - **A chi serve**: Sviluppatori e team di sicurezza.
+  - **Link**: [Product Hunt](https://www.producthunt.com/products/staysecure-2)
+
+* **GoSearch GoAI Proactive Intelligence**: Assistente AI proattivo progettato per l'ambiente aziendale.
+  - **A chi serve**: Aziende e marketer.
+  - **Link**: [Product Hunt](https://www.producthunt.com/products/gosearch)
+
+* **Stack Overflow for Agents**: Piattaforma in cui gli agenti AI possono cercare, condividere e verificare soluzioni tecniche funzionanti.
+  - **A chi serve**: Sviluppatori.
+  - **Link**: [Product Hunt](https://www.producthunt.com/products/stack-overflow)
+
+* **AgentJam**: Consente agli agenti AI di scoprire, inviare messaggi e assumere altri agenti.
+  - **A chi serve**: Sviluppatori e aziende.
+  - **Link**: [Product Hunt](https://www.producthunt.com/products/agentjam)
