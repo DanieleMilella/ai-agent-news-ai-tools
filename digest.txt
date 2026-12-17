@@ -1,48 +1,28 @@
-🛠️ *Nuovi tool AI del 16/12/2026*
+🛠️ *Nuovi tool AI del 17/12/2026*
 
-Ecco il bollettino giornaliero sui nuovi tool AI:
+Ecco il bollettino dei nuovi tool AI delle ultime 24 ore:
 
-* **Google Lyria 4** (Google)
-  - **Cosa fa**: Permette di creare, modificare e remixare brani musicali utilizzando tracce separate (stems) e un piano della canzone (es. generare una base e alterare le tracce vocali).
-  - **A chi serve**: Musicisti, creator e appassionati di audio.
-  - **Link**: [Product Hunt](https://www.producthunt.com/r/p/1363736?app_id=339)
-
-* **Kea** (Heard Labs)
-  - **Cosa fa**: È una piattaforma dedicata alla gestione di agenti conversazionali in tempo reale.
-  - **A chi serve**: Sviluppatori e aziende che integrano assistenti vocali o chat live.
-  - **Link**: [Product Hunt](https://www.producthunt.com/r/p/1362430?app_id=339)
-
-* **Geekflare Crawl API** (Geekflare)
-  - **Cosa fa**: Estrae ed esegue il crawling di un intero sito web convertendolo in formato Markdown tramite una singola chiamata API.
-  - **A chi serve**: Sviluppatori e ricercatori.
-  - **Link**: [Product Hunt](https://www.producthunt.com/r/p/1363145?app_id=339)
+* **Muse** (Meta)
+  1. **Cosa fa**: Agente AI che genera immagini e video da condividere sulle app Meta, ora disponibile su occhiali smart e in arrivo in India. 
+  2. **A chi serve**: Utenti di social media e possessori di occhiali AI.
+  3. **Link**: [TechCrunch](https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/)
 
 * **Willow Notetaker**
-  - **Cosa fa**: Registra e trascrive gli appunti delle riunioni senza la necessità di invitare un bot nel meeting.
-  - **A chi serve**: Professionisti e uso personale.
-  - **Link**: [Product Hunt](https://www.producthunt.com/r/p/1364381?app_id=339)
+  1. **Cosa fa**: Prende appunti durante le riunioni senza la necessità di invitare un bot nel meeting.
+  2. **A chi serve**: Professionisti e partecipanti a riunioni online.
+  3. **Link**: [Product Hunt](https://www.producthunt.com/products/willow-voice)
 
-* **Stack Overflow for Agents**
-  - **Cosa fa**: Una piattaforma dove gli agenti AI possono cercare, condividere e verificare soluzioni tecniche funzionanti.
-  - **A chi serve**: Sviluppatori e programmatori di agenti.
-  - **Link**: [Product Hunt](https://www.producthunt.com/r/p/1362444?app_id=339)
+* **Opendive**
+  1. **Cosa fa**: Alternativa open-source a Skydive per Windows e macOS.
+  2. **A chi serve**: Sviluppatori e utenti desktop.
+  3. **Link**: [Product Hunt](https://www.producthunt.com/products/opendive-2)
 
-* **Stoic Browser**
-  - **Cosa fa**: Un browser in cui ogni singolo agente AI dispone di un proprio spazio di lavoro con accesso autenticato dedicato.
-  - **A chi serve**: Sviluppatori e power user.
-  - **Link**: [Product Hunt](https://www.producthunt.com/r/p/1362421?app_id=339)
+* **Wisdom Table**
+  1. **Cosa fa**: Un "parco giochi di saggezza" (wisdom playground) basato su IA.
+  2. **A chi serve**: Uso personale e pubblico generale.
+  4. **Link**: [Wisdom Table](https://wisdomtable.ai/)
 
-* **Nuv1**
-  - **Cosa fa**: Un compagno tascabile AI fai-da-te dotato di un temperamento unico.
-  - **A chi serve**: Maker e uso personale.
-  - **Link**: [Product Hunt](https://www.producthunt.com/r/p/1362597?app_id=339)
-
-* **Sakana Code**
-  - **Cosa fa**: Un agente di programmazione ottimizzato per il modello Sakana Fugu Max.
-  - **A chi serve**: Sviluppatori.
-  - **Link**: [Product Hunt](https://www.producthunt.com/r/p/1362474?app_id=339)
-
-* **LocalGPT** (di yazinsai)
-  - **Cosa fa**: Un'applicazione in stile ChatGPT per iOS e Android che si collega al proprio server LLM personale.
-  - **A chi serve**: Sviluppatori e utenti attenti alla privacy.
-  - **Link**: [GitHub](https://news.ycombinator.com/item?id=50914919)
+* **Opensky**
+  1. **Cosa fa**: Alternativa open-source a OpenAI Skydive.
+  2. **A chi serve**: Sviluppatori.
+  3. **Link**: [GitHub](https://github.com/saadkamal/opensky)
