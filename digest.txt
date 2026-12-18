@@ -1,28 +1,21 @@
-🛠️ *Nuovi tool AI del 17/12/2026*
+🛠️ *Nuovi tool AI del 18/12/2026*
 
-Ecco il bollettino dei nuovi tool AI delle ultime 24 ore:
+* **Thinking Machines (di Thinking Machines / Murati)**: Modello AI in tempo reale lanciato in anteprima limitata. [Fonte](https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/)
 
-* **Muse** (Meta)
-  1. **Cosa fa**: Agente AI che genera immagini e video da condividere sulle app Meta, ora disponibile su occhiali smart e in arrivo in India. 
-  2. **A chi serve**: Utenti di social media e possessori di occhiali AI.
-  3. **Link**: [TechCrunch](https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/)
+* **Mistral Models (di Mistral)**: Due nuovi modelli open-weight più piccoli ed efficienti che competono con le prestazioni dei concorrenti cinesi. [Fonte](https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/)
 
-* **Willow Notetaker**
-  1. **Cosa fa**: Prende appunti durante le riunioni senza la necessità di invitare un bot nel meeting.
-  2. **A chi serve**: Professionisti e partecipanti a riunioni online.
-  3. **Link**: [Product Hunt](https://www.producthunt.com/products/willow-voice)
+* **Lovable**: Aggiornamento che permette di creare, testare e inviare app mobili native per iOS e Android tramite vibe-coding. [Fonte](https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/)
 
-* **Opendive**
-  1. **Cosa fa**: Alternativa open-source a Skydive per Windows e macOS.
-  2. **A chi serve**: Sviluppatori e utenti desktop.
-  3. **Link**: [Product Hunt](https://www.producthunt.com/products/opendive-2)
+* **Meta's Muse (di Meta)**: Agente e modello vocale ora disponibile per gli sviluppatori, aggiornato per generare immagini e video da condividere sulle app social. [Fonte](https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/)
 
-* **Wisdom Table**
-  1. **Cosa fa**: Un "parco giochi di saggezza" (wisdom playground) basato su IA.
-  2. **A chi serve**: Uso personale e pubblico generale.
-  4. **Link**: [Wisdom Table](https://wisdomtable.ai/)
+* **EmbeddingGemma for Biomedicine (di Google)**: Modello focalizzato sul settore biomedico. [Fonte](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)
 
-* **Opensky**
-  1. **Cosa fa**: Alternativa open-source a OpenAI Skydive.
-  2. **A chi serve**: Sviluppatori.
-  3. **Link**: [GitHub](https://github.com/saadkamal/opensky)
+* **Google Finance iOS App (di Google)**: Nuova app per iOS per tracciare portafogli con dati in tempo reale e approfondimenti AI istantanei. [Fonte](https://blog.google/products-and-platforms/products/search/google-finance-ios-app/)
+
+* **Metergraph Fine Tuned Models**: Tool per effettuare il fine-tune di modelli open-weight sulle proprie tracce di produzione. [Fonte](https://www.producthunt.com/products/metergraph)
+
+* **Context.dev**: Un'unica API per cercare tutto tramite contesto, inclusi web, articoli, notizie, persone e aziende. [Fonte](https://www.producthunt.com/products/context-dev)
+
+* **Gemini Live 1 & Gemini Live Duplex 1 (di Google)**: AI in tempo reale capace di vedere, ascoltare e parlare simultaneamente. [Fonte](https://www.producthunt.com/products/google)
+
+* **Hermes Mobile**: L'app ufficiale dell'agente Hermes per iOS e Android. [Fonte](https://www.producthunt.com/products/hermes-4)
