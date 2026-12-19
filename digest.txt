@@ -1,21 +1,38 @@
-🛠️ *Nuovi tool AI del 18/12/2026*
+🛠️ *Nuovi tool AI del 19/12/2026*
 
-* **Thinking Machines (di Thinking Machines / Murati)**: Modello AI in tempo reale lanciato in anteprima limitata. [Fonte](https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/)
+Ecco il bollettino giornaliero sui nuovi tool AI:
 
-* **Mistral Models (di Mistral)**: Due nuovi modelli open-weight più piccoli ed efficienti che competono con le prestazioni dei concorrenti cinesi. [Fonte](https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/)
+*   **GPT-Live-1.2** (OpenAI):
+    *   **Cosa fa:** Introduce il video full-duplex in ChatGPT e via API, vedendo ciò che condividi mentre ascolta e risponde in tempo reale (es. analizzare un oggetto mostrato in webcam).
+    *   **A chi serve:** Sviluppatori e utenti finali.
+    *   **Link:** [OpenAI News](https://openai.com/index/introducing-gpt-live-1-2)
 
-* **Lovable**: Aggiornamento che permette di creare, testare e inviare app mobili native per iOS e Android tramite vibe-coding. [Fonte](https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/)
+*   **Neural Canvas**:
+    *   **Cosa fa:** Disegna contenuti visivi in tempo reale mentre conversi, permettendoti di modificare il risultato al volo tramite chat.
+    *   **A chi serve:** Designer e creativi.
+    *   **Link:** [Product Hunt](https://www.producthunt.com/products/neural-canvas-3)
 
-* **Meta's Muse (di Meta)**: Agente e modello vocale ora disponibile per gli sviluppatori, aggiornato per generare immagini e video da condividere sulle app social. [Fonte](https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/)
+*   **Revolte 2.0**:
+    *   **Cosa fa:** Fabbrica software autonoma che genera codice, richiedendo la tua approvazione finale prima del rilascio.
+    *   **A chi serve:** Sviluppatori.
+    *   **Link:** [Product Hunt](https://www.producthunt.com/products/revolte)
 
-* **EmbeddingGemma for Biomedicine (di Google)**: Modello focalizzato sul settore biomedico. [Fonte](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)
+*   **Radiq**:
+    *   **Cosa fa:** Individua le attività lavorative ripetitive e crea automazioni su misura.
+    *   **A chi serve:** Professionisti e marketer.
+    *   **Link:** [Product Hunt](https://www.producthunt.com/products/radiq)
 
-* **Google Finance iOS App (di Google)**: Nuova app per iOS per tracciare portafogli con dati in tempo reale e approfondimenti AI istantanei. [Fonte](https://blog.google/products-and-platforms/products/search/google-finance-ios-app/)
+*   **Ichi Go**:
+    *   **Cosa fa:** Genera una casa in 3D e i relativi piani per i permessi edilizi partendo da un semplice prompt testuale.
+    *   **A chi serve:** Architetti e designer.
+    *   **Link:** [Product Hunt](https://www.producthunt.com/products/ichi-go)
 
-* **Metergraph Fine Tuned Models**: Tool per effettuare il fine-tune di modelli open-weight sulle proprie tracce di produzione. [Fonte](https://www.producthunt.com/products/metergraph)
+*   **Suzu Transcribe**:
+    *   **Cosa fa:** Converte una canzone registrata in uno spartito musicale per qualsiasi strumento.
+    *   **A chi serve:** Musicisti e appassionati.
+    *   **Link:** [Product Hunt](https://www.producthunt.com/products/suzu-transcribe)
 
-* **Context.dev**: Un'unica API per cercare tutto tramite contesto, inclusi web, articoli, notizie, persone e aziende. [Fonte](https://www.producthunt.com/products/context-dev)
-
-* **Gemini Live 1 & Gemini Live Duplex 1 (di Google)**: AI in tempo reale capace di vedere, ascoltare e parlare simultaneamente. [Fonte](https://www.producthunt.com/products/google)
-
-* **Hermes Mobile**: L'app ufficiale dell'agente Hermes per iOS e Android. [Fonte](https://www.producthunt.com/products/hermes-4)
+*   **Gamabl**:
+    *   **Cosa fa:** Consente di giocare e creare giochi tridimensionali semplicemente chattando.
+    *   **A chi serve:** Creativi e gamer.
+    *   **Link:** [Product Hunt](https://www.producthunt.com/products/gamabl)
