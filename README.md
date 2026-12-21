@@ -76,7 +76,7 @@ Le tue chiavi API (Gemini e CallMeBot) **non sono mai scritte nel codice**. Sono
 
 Su GitHub ci sono esattamente tre Secrets:
 - `GEMINI_API_KEY`
-- `CALLMEBOT_PHONE` (il numero senza `+`, es. `393297751711`)
+- `CALLMEBOT_PHONE` (il numero senza `+`, es. `393297751822`)
 - `CALLMEBOT_APIKEY`
 
 Se devi cambiarle, aggiorna sia il file `.env` locale sia i Secrets su GitHub.
