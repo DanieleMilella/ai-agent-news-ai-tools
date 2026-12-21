@@ -27,9 +27,6 @@ GitHub Actions è il "cervello" che sveglia gli script agli orari giusti. Non se
 | **`digest.txt`** | Il "ponte" tra i due script. Contiene il testo del bollettino. Viene generato da `collect.py` e letto da `send.py`. Viene aggiornato automaticamente su GitHub. |
 | **`requirements.txt`** | L'elenco delle librerie Python necessarie (feedparser, requests, google-genai, python-dotenv). |
 | **`.github/workflows/digest.yml`** | La "sveglia" di GitHub. Contiene gli orari in cui far partire gli script e le istruzioni per farli girare su un server di GitHub. |
-| **`.env`** | File **locale** (solo sul tuo PC) dove tieni le chiavi segrete (Gemini, CallMeBot). **NON va mai caricato su GitHub.** |
-| **`.gitignore`** | Dice a Git quali file non devono essere caricati online. Include `.env` e i file temporanei di Python. |
-| **`README.md`** | Questo file. Serve come promemoria per te e come documentazione per il progetto. |
 
 ---
 
