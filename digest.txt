@@ -1,3 +1,8 @@
-🛠️ *Nuovi tool AI del 20/12/2026*
+🛠️ *Nuovi tool AI del 21/12/2026*
 
-Nessun nuovo tool AI rilevante nelle ultime 24 ore.
+* **Tarry**
+  1. **Produttore:** Non specificato.
+  2. **Cosa fa:** È un assistente personale che esegue l'intelligenza artificiale direttamente sul proprio PC (es. gestire file o automatizzare attività locali sfruttando la potenza di calcolo del proprio computer).
+  3. **A chi serve:** Uso personale e sviluppatori.
+  4. **Cosa lo distingue:** Esegue l'AI in locale sul computer dell'utente.
+  5. [Link](https://www.producthunt.com/products/tarry)
