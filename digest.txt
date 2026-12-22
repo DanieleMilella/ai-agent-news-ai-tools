@@ -1,8 +1,23 @@
-🛠️ *Nuovi tool AI del 21/12/2026*
+🛠️ *Nuovi tool AI del 22/12/2026*
 
-* **Tarry**
-  1. **Produttore:** Non specificato.
-  2. **Cosa fa:** È un assistente personale che esegue l'intelligenza artificiale direttamente sul proprio PC (es. gestire file o automatizzare attività locali sfruttando la potenza di calcolo del proprio computer).
-  3. **A chi serve:** Uso personale e sviluppatori.
-  4. **Cosa lo distingue:** Esegue l'AI in locale sul computer dell'utente.
-  5. [Link](https://www.producthunt.com/products/tarry)
+Ecco il bollettino dei nuovi tool AI delle ultime 24 ore:
+
+* **GPT-6.2 Cyber** (OpenAI)
+  * **Cosa fa**: Un nuovo modello di cybersecurity per la ricerca sulle vulnerabilità e il reverse engineering binario, accessibile tramite Daybreak Red per aiutare i difensori a patchare i sistemi. Esempio: analizzare un binario per identificare falle di sicurezza.
+  * **A chi serve**: Esperti di cybersecurity e sviluppatori.
+  * **Link**: [OpenAI](https://openai.com/index/introducing-gpt-6-2-cyber)
+
+* **Nuovi modelli Sonnet e Opus** (Anthropic)
+  * **Cosa fa**: Nuove versioni dei modelli Anthropic dotate di competenze 3D avanzate, mantenendo invariati i prezzi. Esempio: generare o manipolare oggetti e modelli tridimensionali tramite prompt.
+  * **A chi serve**: Developer, designer e creativi 3D.
+  * **Link**: [TechCrunch](https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/)
+
+* **Instinct**
+  * **Cosa fa**: Un agente AI che permette di navigare su Amazon, integrandosi con Alexa per completare il checkout. Esempio: cercare prodotti e gestire gli acquisti in modo automatizzato.
+  * **A chi serve**: Utenti e-commerce e marketer.
+  * **Link**: [TechCrunch](https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/)
+
+* **slean** (vjeux)
+  * **Cosa fa**: Un toolchain Lean 4 più veloce e "drop-in" che funziona immediatamente. Esempio: velocizzare l'esecuzione e la gestione di progetti Lean 4.
+  * **A chi serve**: Sviluppatori e ricercatori.
+  * **Link**: [GitHub](https://github.com/vjeux/slean)
