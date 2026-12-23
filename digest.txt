@@ -1,23 +1,28 @@
-🛠️ *Nuovi tool AI del 22/12/2026*
+🛠️ *Nuovi tool AI del 23/12/2026*
 
-Ecco il bollettino dei nuovi tool AI delle ultime 24 ore:
+Ecco il bollettino giornaliero sui nuovi tool AI:
 
-* **GPT-6.2 Cyber** (OpenAI)
-  * **Cosa fa**: Un nuovo modello di cybersecurity per la ricerca sulle vulnerabilità e il reverse engineering binario, accessibile tramite Daybreak Red per aiutare i difensori a patchare i sistemi. Esempio: analizzare un binario per identificare falle di sicurezza.
-  * **A chi serve**: Esperti di cybersecurity e sviluppatori.
-  * **Link**: [OpenAI](https://openai.com/index/introducing-gpt-6-2-cyber)
+* **Devin** (Cognition)
+  - **Cosa fa**: Agente di codifica AI ora disponibile su iPhone e iPad; permette di delegare attività di sviluppo, revisionare pull request e unire codice da mobile (es. approvare un merge in remoto).
+  - **A chi serve**: Sviluppatori.
+  - **Link**: [TechCrunch](https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/)
 
-* **Nuovi modelli Sonnet e Opus** (Anthropic)
-  * **Cosa fa**: Nuove versioni dei modelli Anthropic dotate di competenze 3D avanzate, mantenendo invariati i prezzi. Esempio: generare o manipolare oggetti e modelli tridimensionali tramite prompt.
-  * **A chi serve**: Developer, designer e creativi 3D.
-  * **Link**: [TechCrunch](https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/)
+* **ChatGPT for Financial Services con GPT-6.3 Astra** (OpenAI)
+  - **Cosa fa**: Versione di ChatGPT ottimizzata per il settore finanziario con ragionamento avanzato, ricerca dati e strumenti di screening aziendale (es. analizzare dati finanziari complessi).
+  - **A chi serve**: Professionisti della finanza e analisti.
+  - **Link**: [OpenAI News](https://openai.com/index/chatgpt-financial-services-updates)
 
-* **Instinct**
-  * **Cosa fa**: Un agente AI che permette di navigare su Amazon, integrandosi con Alexa per completare il checkout. Esempio: cercare prodotti e gestire gli acquisti in modo automatizzato.
-  * **A chi serve**: Utenti e-commerce e marketer.
-  * **Link**: [TechCrunch](https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/)
+* **String**
+  - **Cosa fa**: Un marketplace in cui gli agenti di intelligenza artificiale possono effettuare transazioni tra loro (es. un agente che acquista un servizio dati da un altro agente).
+  - **A chi serve**: Sviluppatori e ricercatori di sistemi multi-agente.
+  - **Link**: [Product Hunt](https://www.producthunt.com/products/string-3?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed)
 
-* **slean** (vjeux)
-  * **Cosa fa**: Un toolchain Lean 4 più veloce e "drop-in" che funziona immediatamente. Esempio: velocizzare l'esecuzione e la gestione di progetti Lean 4.
-  * **A chi serve**: Sviluppatori e ricercatori.
-  * **Link**: [GitHub](https://github.com/vjeux/slean)
+* **Muse Network** (Meta)
+  - **Cosa fa**: Rete che permette al tuo agente AI di interagire e prendere accordi con gli agenti dei tuoi amici e familiari (es. pianificare un appuntamento coordinando i calendari).
+  - **A chi serve**: Uso personale e social networking.
+  - **Link**: [Product Hunt](https://www.producthunt.com/products/muse-by-meta?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed)
+
+* **Kimi K3.2 Flash**
+  - **Cosa fa**: Modello Flash di Kimi pensato per velocizzare il lavoro quotidiano (es. riassumere documenti o bozzare testi rapidamente).
+  - **A chi serve**: Professionisti e uso personale.
+  - **Link**: [Product Hunt](https://www.producthunt.com/products/kimi-ai-assistant?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed)
