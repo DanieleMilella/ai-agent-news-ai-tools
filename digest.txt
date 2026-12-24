@@ -1,28 +1,11 @@
-🛠️ *Nuovi tool AI del 23/12/2026*
+🛠️ *Nuovi tool AI del 24/12/2026*
 
-Ecco il bollettino giornaliero sui nuovi tool AI:
+Ecco il bollettino dei nuovi tool AI delle ultime 24 ore:
 
-* **Devin** (Cognition)
-  - **Cosa fa**: Agente di codifica AI ora disponibile su iPhone e iPad; permette di delegare attività di sviluppo, revisionare pull request e unire codice da mobile (es. approvare un merge in remoto).
-  - **A chi serve**: Sviluppatori.
-  - **Link**: [TechCrunch](https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/)
+*   **Bob**: motore 3D open-source che un agente AI può controllare direttamente (es. per generare e gestire mondi tridimensionali). **A chi serve**: sviluppatori e creatori di mondi virtuali. [Link](https://www.producthunt.com/products/bob-6?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed)
 
-* **ChatGPT for Financial Services con GPT-6.3 Astra** (OpenAI)
-  - **Cosa fa**: Versione di ChatGPT ottimizzata per il settore finanziario con ragionamento avanzato, ricerca dati e strumenti di screening aziendale (es. analizzare dati finanziari complessi).
-  - **A chi serve**: Professionisti della finanza e analisti.
-  - **Link**: [OpenAI News](https://openai.com/index/chatgpt-financial-services-updates)
+*   **Osaurus (per iPhone e iPad)**: applicazione per chiamare agenti in esecuzione locale e ricevere le loro chiamate di ritorno (es. interagire vocalmente o da remoto con i propri script AI). **A chi serve**: sviluppatori e utenti tecnici. [Link](https://www.producthunt.com/products/osaurus)
 
-* **String**
-  - **Cosa fa**: Un marketplace in cui gli agenti di intelligenza artificiale possono effettuare transazioni tra loro (es. un agente che acquista un servizio dati da un altro agente).
-  - **A chi serve**: Sviluppatori e ricercatori di sistemi multi-agente.
-  - **Link**: [Product Hunt](https://www.producthunt.com/products/string-3?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed)
+*   **Devin (per iPhone e iPad)**: app di Cognition per avviare, guidare e unire il lavoro di un agente di programmazione direttamente dal telefono (es. gestire task di codice in mobilità). **A chi serve**: sviluppatori. [Link](https://www.producthunt.com/products/devin-by-cognition)
 
-* **Muse Network** (Meta)
-  - **Cosa fa**: Rete che permette al tuo agente AI di interagire e prendere accordi con gli agenti dei tuoi amici e familiari (es. pianificare un appuntamento coordinando i calendari).
-  - **A chi serve**: Uso personale e social networking.
-  - **Link**: [Product Hunt](https://www.producthunt.com/products/muse-by-meta?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed)
-
-* **Kimi K3.2 Flash**
-  - **Cosa fa**: Modello Flash di Kimi pensato per velocizzare il lavoro quotidiano (es. riassumere documenti o bozzare testi rapidamente).
-  - **A chi serve**: Professionisti e uso personale.
-  - **Link**: [Product Hunt](https://www.producthunt.com/products/kimi-ai-assistant?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed)
+*   **Lelu**: sistema di protezione e barriere di sicurezza per Claude Code, Codex e altri agenti AI (es. prevenire azioni indesiderate durante la scrittura di codice). **A chi serve**: sviluppatori e team di sicurezza. [Link](https://www.producthunt.com/products/lelu-ai)
