@@ -1,11 +1,9 @@
-🛠️ *Nuovi tool AI del 24/12/2026*
+🛠️ *Nuovi tool AI del 25/12/2026*
 
-Ecco il bollettino dei nuovi tool AI delle ultime 24 ore:
+Ecco il bollettino giornaliero sui nuovi tool AI delle ultime 24 ore:
 
-*   **Bob**: motore 3D open-source che un agente AI può controllare direttamente (es. per generare e gestire mondi tridimensionali). **A chi serve**: sviluppatori e creatori di mondi virtuali. [Link](https://www.producthunt.com/products/bob-6?utm_campaign=producthunt-atom-posts-feed&utm_medium=rss-feed&utm_source=producthunt-atom-posts-feed)
-
-*   **Osaurus (per iPhone e iPad)**: applicazione per chiamare agenti in esecuzione locale e ricevere le loro chiamate di ritorno (es. interagire vocalmente o da remoto con i propri script AI). **A chi serve**: sviluppatori e utenti tecnici. [Link](https://www.producthunt.com/products/osaurus)
-
-*   **Devin (per iPhone e iPad)**: app di Cognition per avviare, guidare e unire il lavoro di un agente di programmazione direttamente dal telefono (es. gestire task di codice in mobilità). **A chi serve**: sviluppatori. [Link](https://www.producthunt.com/products/devin-by-cognition)
-
-*   **Lelu**: sistema di protezione e barriere di sicurezza per Claude Code, Codex e altri agenti AI (es. prevenire azioni indesiderate durante la scrittura di codice). **A chi serve**: sviluppatori e team di sicurezza. [Link](https://www.producthunt.com/products/lelu-ai)
+* **Things (integrazione AI)** – Sviluppato dal team di Things in collaborazione con OpenAI e Anthropic.
+  * **Cosa fa**: Consente di gestire impegni e progetti tramite i chatbot ChatGPT e Claude. *Esempio d'uso*: chiedere a Claude di pianificare la giornata creando automaticamente le relative attività nell'app.
+  * **A chi serve**: Utenti alla ricerca di produttività personale e organizzazione quotidiana.
+  * **Cosa lo distingue**: Porta la gestione dei task direttamente dentro i principali assistenti AI conversazionali.
+  * [Link alla fonte](https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/)
