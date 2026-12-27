@@ -1,15 +1,3 @@
-🛠️ *Nuovi tool AI del 26/12/2026*
+🛠️ *Nuovi tool AI del 27/12/2026*
 
-* **HeyMint**
-  1. **Produttore:** Non specificato.
-  2. **Cosa fa:** È un assistente vocale open-source che si integra direttamente nel notch del Mac. Esempio d'uso: dettare note o impartire comandi vocali rapidi senza aprire altre finestre.
-  3. **A chi serve:** Utenti Mac e uso personale.
-  4. **Cosa lo distingue:** Vive nativamente nel notch del computer.
-  5. [Fonte](https://www.producthunt.com/products/hey-mint)
-
-* **Neutrino-2**
-  1. **Produttore:** Non specificato.
-  2. **Cosa fa:** Un modello di ragionamento avanzato da 26B compresso in soli 4.8GB. Esempio d'uso: eseguire calcoli logici complessi localmente su dispositivi con risorse limitate.
-  3. **A chi serve:** Sviluppatori e ricercatori.
-  4. **Cosa lo distingue:** Offre capacità di ragionamento di frontiera (26B) in un formato estremamente leggero (4.8GB).
-  5. [Fonte](https://www.producthunt.com/products/neutrino-2)
+Nessun nuovo tool AI rilevante nelle ultime 24 ore.
