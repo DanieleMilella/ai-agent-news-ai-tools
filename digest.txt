@@ -1,3 +1,7 @@
-🛠️ *Nuovi tool AI del 27/12/2026*
+🛠️ *Nuovi tool AI del 28/12/2026*
 
-Nessun nuovo tool AI rilevante nelle ultime 24 ore.
+* **Tower of HN** (Product Hunt)
+  1. **Cosa fa**: Trasforma i commenti di Hacker News in contenuti audio da ascoltare ad alta voce. Esempio d'uso: ascoltare le discussioni di una notizia tech mentre si è in movimento.
+  2. **A chi serve**: Appassionati di tecnologia e sviluppatori che seguono Hacker News.
+  3. **Cosa lo distingue**: Offre un'esperienza d'ascolto immersiva e vocale della community.
+  4. **Link**: [Fonte](https://www.producthunt.com/products/tower-of-hn)
