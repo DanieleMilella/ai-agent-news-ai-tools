@@ -1,7 +1,6 @@
-🛠️ *Nuovi tool AI del 28/12/2026*
+🛠️ *Nuovi tool AI del 29/12/2026*
 
-* **Tower of HN** (Product Hunt)
-  1. **Cosa fa**: Trasforma i commenti di Hacker News in contenuti audio da ascoltare ad alta voce. Esempio d'uso: ascoltare le discussioni di una notizia tech mentre si è in movimento.
-  2. **A chi serve**: Appassionati di tecnologia e sviluppatori che seguono Hacker News.
-  3. **Cosa lo distingue**: Offre un'esperienza d'ascolto immersiva e vocale della community.
-  4. **Link**: [Fonte](https://www.producthunt.com/products/tower-of-hn)
+* **Willow Notetaker per iOS** (Product Hunt)
+  1. **Cosa fa**: App per iOS che permette di prendere e portare con sé gli appunti delle riunioni (es. registrare e riassumere conversazioni in mobilità).
+  2. **A chi serve**: Professionisti, marketer e chiunque gestisca riunioni frequenti.
+  3. **Link**: [Product Hunt](https://www.producthunt.com/products/willow-voice)
