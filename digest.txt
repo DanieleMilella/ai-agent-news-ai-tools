@@ -1,6 +1,29 @@
-🛠️ *Nuovi tool AI del 29/12/2026*
+🛠️ *Nuovi tool AI del 30/12/2026*
 
-* **Willow Notetaker per iOS** (Product Hunt)
-  1. **Cosa fa**: App per iOS che permette di prendere e portare con sé gli appunti delle riunioni (es. registrare e riassumere conversazioni in mobilità).
-  2. **A chi serve**: Professionisti, marketer e chiunque gestisca riunioni frequenti.
-  3. **Link**: [Product Hunt](https://www.producthunt.com/products/willow-voice)
+* **Nuko**
+  - **Cosa fa**: Tool di motion design basato su browser e pensato per l'AI. Esempio: creare e animare grafica in movimento direttamente via web.
+  - **A chi serve**: Designer.
+  - [Link](https://www.producthunt.com/products/nuko)
+
+* **NVIDIA Open Computer Agent (NOCA)**
+  - **Produttore**: NVIDIA.
+  - **Cosa fa**: Agente AI open-source per l'automazione sicura del computer. Esempio: automatizzare flussi di lavoro complessi sul desktop in sicurezza.
+  - **A chi serve**: Sviluppatori e utenti tecnici.
+  - [Link](https://www.producthunt.com/products/nvidia)
+
+* **Step Code**
+  - **Produttore**: StepFun.
+  - **Cosa fa**: Agente di programmazione per attività di lunga durata. Esempio: gestire e sviluppare progetti di codifica complessi nel tempo.
+  - **A chi serve**: Sviluppatori.
+  - [Link](https://www.producthunt.com/products/step-3-5-flash)
+
+* **Trinkets**
+  - **Cosa fa**: Genera piccole illustrazioni SVG animate. Esempio: aggiungere icone animate a un sito web.
+  - **A chi serve**: Designer e sviluppatori web.
+  - [Link](https://www.producthunt.com/products/trinkets)
+
+* **Trapman** (Show HN)
+  - **Produttore**: colombo-77.
+  - **Cosa fa**: Labirinto honeypot senza fine per agenti di attacco AI come ARTEX. Esempio: deviare e intrappolare bot malevoli.
+  - **A chi serve**: Sviluppatori ed esperti di sicurezza.
+  - [Link](https://github.com/colombo-77/trapman)
