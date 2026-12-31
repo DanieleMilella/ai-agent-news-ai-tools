@@ -1,29 +1,25 @@
-🛠️ *Nuovi tool AI del 30/12/2026*
+🛠️ *Nuovi tool AI del 31/12/2026*
 
-* **Nuko**
-  - **Cosa fa**: Tool di motion design basato su browser e pensato per l'AI. Esempio: creare e animare grafica in movimento direttamente via web.
-  - **A chi serve**: Designer.
-  - [Link](https://www.producthunt.com/products/nuko)
+* **AI USB Hub**
+  1. **Nome del tool:** AI USB Hub.
+  2. **Cosa fa:** Permette a un agente AI di riavviare un dispositivo USB alla volta (es. riavviare una webcam bloccata via software).
+  3. **A chi serve:** Sviluppatori e utenti tecnici.
+  4. **Link:** [Product Hunt](https://www.producthunt.com/products/ai-usb-hub)
 
-* **NVIDIA Open Computer Agent (NOCA)**
-  - **Produttore**: NVIDIA.
-  - **Cosa fa**: Agente AI open-source per l'automazione sicura del computer. Esempio: automatizzare flussi di lavoro complessi sul desktop in sicurezza.
-  - **A chi serve**: Sviluppatori e utenti tecnici.
-  - [Link](https://www.producthunt.com/products/nvidia)
+* **Tesser**
+  1. **Nome del tool:** Tesser.
+  2. **Cosa fa:** Fornisce una macchina cloud dedicata per ogni agente di codifica e worktree (es. isolare l'ambiente di sviluppo per un task di programmazione).
+  3. **A chi serve:** Sviluppatori.
+  4. **Link:** [Product Hunt](https://www.producthunt.com/products/tesser-2)
 
-* **Step Code**
-  - **Produttore**: StepFun.
-  - **Cosa fa**: Agente di programmazione per attività di lunga durata. Esempio: gestire e sviluppare progetti di codifica complessi nel tempo.
-  - **A chi serve**: Sviluppatori.
-  - [Link](https://www.producthunt.com/products/step-3-5-flash)
+* **workflou**
+  1. **Nome del tool:** workflou.
+  2. **Cosa fa:** Mostra come funziona un'applicazione scritta da un'intelligenza artificiale (es. visualizzare la struttura e i flussi di codice generati in automatico).
+  3. **A chi serve:** Sviluppatori e programmatori.
+  4. **Link:** [Product Hunt](https://www.producthunt.com/products/workflou)
 
-* **Trinkets**
-  - **Cosa fa**: Genera piccole illustrazioni SVG animate. Esempio: aggiungere icone animate a un sito web.
-  - **A chi serve**: Designer e sviluppatori web.
-  - [Link](https://www.producthunt.com/products/trinkets)
-
-* **Trapman** (Show HN)
-  - **Produttore**: colombo-77.
-  - **Cosa fa**: Labirinto honeypot senza fine per agenti di attacco AI come ARTEX. Esempio: deviare e intrappolare bot malevoli.
-  - **A chi serve**: Sviluppatori ed esperti di sicurezza.
-  - [Link](https://github.com/colombo-77/trapman)
+* **CPM-o Desktop**
+  1. **Nome del tool:** CPM-o Desktop.
+  2. **Cosa fa:** Consente di parlare vocalmente con il proprio agente AI mentre sta lavorando (es. dare istruzioni a voce durante l'esecuzione di un task).
+  3. **A chi serve:** Sviluppatori e uso personale.
+  4. **Link:** [Product Hunt](https://www.producthunt.com/products/minicpm-4-0)
