@@ -1,25 +1,7 @@
-🛠️ *Nuovi tool AI del 31/12/2026*
+🛠️ *Nuovi tool AI del 01/01/2027*
 
-* **AI USB Hub**
-  1. **Nome del tool:** AI USB Hub.
-  2. **Cosa fa:** Permette a un agente AI di riavviare un dispositivo USB alla volta (es. riavviare una webcam bloccata via software).
-  3. **A chi serve:** Sviluppatori e utenti tecnici.
-  4. **Link:** [Product Hunt](https://www.producthunt.com/products/ai-usb-hub)
-
-* **Tesser**
-  1. **Nome del tool:** Tesser.
-  2. **Cosa fa:** Fornisce una macchina cloud dedicata per ogni agente di codifica e worktree (es. isolare l'ambiente di sviluppo per un task di programmazione).
-  3. **A chi serve:** Sviluppatori.
-  4. **Link:** [Product Hunt](https://www.producthunt.com/products/tesser-2)
-
-* **workflou**
-  1. **Nome del tool:** workflou.
-  2. **Cosa fa:** Mostra come funziona un'applicazione scritta da un'intelligenza artificiale (es. visualizzare la struttura e i flussi di codice generati in automatico).
-  3. **A chi serve:** Sviluppatori e programmatori.
-  4. **Link:** [Product Hunt](https://www.producthunt.com/products/workflou)
-
-* **CPM-o Desktop**
-  1. **Nome del tool:** CPM-o Desktop.
-  2. **Cosa fa:** Consente di parlare vocalmente con il proprio agente AI mentre sta lavorando (es. dare istruzioni a voce durante l'esecuzione di un task).
-  3. **A chi serve:** Sviluppatori e uso personale.
-  4. **Link:** [Product Hunt](https://www.producthunt.com/products/minicpm-4-0)
+* **Unsloth Creative Studio** (Produttore: Unsloth)
+  * **Cosa fa**: Consente di creare immagini, video e audio utilizzando l'intelligenza artificiale direttamente in locale (es. genera contenuti multimediali sul proprio computer senza dipendere da cloud esterni).
+  * **A chi serve**: Designer, creatori di contenuti e sviluppatori interessati alla privacy e all'uso di IA locali.
+  * **Cosa lo distingue**: Permette la generazione multimodale (immagini, video, audio) sfruttando modelli locali.
+  * **Link**: [Product Hunt](https://www.producthunt.com/products/unsloth)
