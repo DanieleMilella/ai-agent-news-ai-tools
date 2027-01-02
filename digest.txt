@@ -1,7 +1,19 @@
-🛠️ *Nuovi tool AI del 01/01/2027*
+🛠️ *Nuovi tool AI del 02/01/2027*
 
-* **Unsloth Creative Studio** (Produttore: Unsloth)
-  * **Cosa fa**: Consente di creare immagini, video e audio utilizzando l'intelligenza artificiale direttamente in locale (es. genera contenuti multimediali sul proprio computer senza dipendere da cloud esterni).
-  * **A chi serve**: Designer, creatori di contenuti e sviluppatori interessati alla privacy e all'uso di IA locali.
-  * **Cosa lo distingue**: Permette la generazione multimodale (immagini, video, audio) sfruttando modelli locali.
-  * **Link**: [Product Hunt](https://www.producthunt.com/products/unsloth)
+* **Hum**
+  1. **Tool:** Hum.
+  2. **Cosa fa:** Permette ai tuoi agenti di intelligenza artificiale di comunicare tra loro (es. coordinare un team di agenti per automatizzare un flusso di lavoro).
+  3. **A chi serve:** Sviluppatori e professionisti dell'automazione.
+  4. **Link:** [Fonte](https://www.producthunt.com/products/hum-9)
+
+* **DoTell**
+  1. **Tool:** DoTell.
+  2. **Cosa fa:** Un canvas infinito in cui l'IA mappa e organizza le tue idee (es. strutturare visivamente un brainstorming per un progetto).
+  3. **A chi serve:** Designer, marketer e creativi.
+  4. **Link:** [Fonte](https://www.producthunt.com/products/dotell)
+
+* **VM Bridge**
+  1. **Tool:** VM Bridge.
+  2. **Cosa fa:** Esegue Google Antigravity su macchine virtuali cloud che vanno in pausa quando sono inattive (es. ottimizzare i costi di calcolo del server).
+  3. **A chi serve:** Sviluppatori e amministratori di sistemi.
+  5. **Link:** [Fonte](https://www.producthunt.com/products/vm-bridge)
